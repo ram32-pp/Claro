@@ -1,0 +1,5267 @@
+{
+  "type": "FeatureCollection",
+  "name": "Jhimpir_Wind_Corridor_Multispectral_Alerts",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "metadata": {
+    "mission": "Claro Orbital Grid Telemetry",
+    "processor": "Harmonized Sentinel-2 Multi-Spectral Engine",
+    "total_nodes_sampled": 181,
+    "generated_utc": "2026-11-22T05:47:53Z"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.974365,
+          25.074699
+        ]
+      },
+      "properties": {
+        "id": "JHM-001",
+        "asset_id": "Pylon Station #1 (Span 1-2)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.0,
+        "stationing_m": 0.0,
+        "ndwi_soil_saturation": -0.1956,
+        "ndmi_moisture_index": -0.1156,
+        "ndvi_surface_cover": 0.0823,
+        "ndbi_ground_disturbance": 0.1156,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.974778,
+          25.074449
+        ]
+      },
+      "properties": {
+        "id": "JHM-002",
+        "asset_id": "Pylon Station #2 (Span 2-3)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.05,
+        "stationing_m": 50.0,
+        "ndwi_soil_saturation": -0.2749,
+        "ndmi_moisture_index": -0.1583,
+        "ndvi_surface_cover": 0.1702,
+        "ndbi_ground_disturbance": 0.1583,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.975191,
+          25.0742
+        ]
+      },
+      "properties": {
+        "id": "JHM-003",
+        "asset_id": "Pylon Station #3 (Span 3-4)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.1,
+        "stationing_m": 100.0,
+        "ndwi_soil_saturation": -0.2932,
+        "ndmi_moisture_index": -0.1593,
+        "ndvi_surface_cover": 0.1944,
+        "ndbi_ground_disturbance": 0.1593,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.975604,
+          25.07395
+        ]
+      },
+      "properties": {
+        "id": "JHM-004",
+        "asset_id": "Pylon Station #4 (Span 4-5)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.15,
+        "stationing_m": 150.0,
+        "ndwi_soil_saturation": -0.2385,
+        "ndmi_moisture_index": -0.1434,
+        "ndvi_surface_cover": 0.1377,
+        "ndbi_ground_disturbance": 0.1434,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.976017,
+          25.0737
+        ]
+      },
+      "properties": {
+        "id": "JHM-005",
+        "asset_id": "Pylon Station #5 (Span 5-6)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.2,
+        "stationing_m": 200.0,
+        "ndwi_soil_saturation": -0.3324,
+        "ndmi_moisture_index": -0.1612,
+        "ndvi_surface_cover": 0.2344,
+        "ndbi_ground_disturbance": 0.1612,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.97643,
+          25.073451
+        ]
+      },
+      "properties": {
+        "id": "JHM-006",
+        "asset_id": "Pylon Station #6 (Span 6-7)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.25,
+        "stationing_m": 250.0,
+        "ndwi_soil_saturation": -0.3418,
+        "ndmi_moisture_index": -0.1435,
+        "ndvi_surface_cover": 0.2624,
+        "ndbi_ground_disturbance": 0.1435,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.976843,
+          25.073201
+        ]
+      },
+      "properties": {
+        "id": "JHM-007",
+        "asset_id": "Pylon Station #7 (Span 7-8)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.3,
+        "stationing_m": 300.0,
+        "ndwi_soil_saturation": -0.3841,
+        "ndmi_moisture_index": -0.1317,
+        "ndvi_surface_cover": 0.3102,
+        "ndbi_ground_disturbance": 0.1317,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.977256,
+          25.072951
+        ]
+      },
+      "properties": {
+        "id": "JHM-008",
+        "asset_id": "Pylon Station #8 (Span 8-9)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.35,
+        "stationing_m": 350.0,
+        "ndwi_soil_saturation": -0.3605,
+        "ndmi_moisture_index": -0.1353,
+        "ndvi_surface_cover": 0.2729,
+        "ndbi_ground_disturbance": 0.1353,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.977669,
+          25.072702
+        ]
+      },
+      "properties": {
+        "id": "JHM-009",
+        "asset_id": "Pylon Station #9 (Span 9-10)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.4,
+        "stationing_m": 400.0,
+        "ndwi_soil_saturation": -0.2052,
+        "ndmi_moisture_index": -0.1148,
+        "ndvi_surface_cover": 0.095,
+        "ndbi_ground_disturbance": 0.1148,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.978082,
+          25.072452
+        ]
+      },
+      "properties": {
+        "id": "JHM-010",
+        "asset_id": "Pylon Station #10 (Span 10-11)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.45,
+        "stationing_m": 450.0,
+        "ndwi_soil_saturation": -0.2217,
+        "ndmi_moisture_index": -0.1484,
+        "ndvi_surface_cover": 0.1066,
+        "ndbi_ground_disturbance": 0.1484,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.978495,
+          25.072202
+        ]
+      },
+      "properties": {
+        "id": "JHM-011",
+        "asset_id": "Pylon Station #11 (Span 11-12)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.5,
+        "stationing_m": 500.0,
+        "ndwi_soil_saturation": -0.2343,
+        "ndmi_moisture_index": -0.1395,
+        "ndvi_surface_cover": 0.1125,
+        "ndbi_ground_disturbance": 0.1395,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.978908,
+          25.071953
+        ]
+      },
+      "properties": {
+        "id": "JHM-012",
+        "asset_id": "Pylon Station #12 (Span 12-13)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.55,
+        "stationing_m": 550.0,
+        "ndwi_soil_saturation": -0.2482,
+        "ndmi_moisture_index": -0.1549,
+        "ndvi_surface_cover": 0.1245,
+        "ndbi_ground_disturbance": 0.1549,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.979321,
+          25.071703
+        ]
+      },
+      "properties": {
+        "id": "JHM-013",
+        "asset_id": "Pylon Station #13 (Span 13-14)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.6,
+        "stationing_m": 600.0,
+        "ndwi_soil_saturation": -0.3232,
+        "ndmi_moisture_index": -0.1367,
+        "ndvi_surface_cover": 0.2179,
+        "ndbi_ground_disturbance": 0.1367,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.979734,
+          25.071453
+        ]
+      },
+      "properties": {
+        "id": "JHM-014",
+        "asset_id": "Pylon Station #14 (Span 14-15)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.65,
+        "stationing_m": 650.0,
+        "ndwi_soil_saturation": -0.1591,
+        "ndmi_moisture_index": -0.0848,
+        "ndvi_surface_cover": 0.0735,
+        "ndbi_ground_disturbance": 0.0848,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.980146,
+          25.071202
+        ]
+      },
+      "properties": {
+        "id": "JHM-015",
+        "asset_id": "Pylon Station #15 (Span 15-16)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.7,
+        "stationing_m": 700.0,
+        "ndwi_soil_saturation": -0.2465,
+        "ndmi_moisture_index": -0.1747,
+        "ndvi_surface_cover": 0.1256,
+        "ndbi_ground_disturbance": 0.1747,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.980558,
+          25.07095
+        ]
+      },
+      "properties": {
+        "id": "JHM-016",
+        "asset_id": "Pylon Station #16 (Span 16-17)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.75,
+        "stationing_m": 750.0,
+        "ndwi_soil_saturation": -0.2107,
+        "ndmi_moisture_index": -0.131,
+        "ndvi_surface_cover": 0.0934,
+        "ndbi_ground_disturbance": 0.131,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.980969,
+          25.070698
+        ]
+      },
+      "properties": {
+        "id": "JHM-017",
+        "asset_id": "Pylon Station #17 (Span 17-18)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.8,
+        "stationing_m": 800.0,
+        "ndwi_soil_saturation": -0.1901,
+        "ndmi_moisture_index": -0.1147,
+        "ndvi_surface_cover": 0.0822,
+        "ndbi_ground_disturbance": 0.1147,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.981381,
+          25.070447
+        ]
+      },
+      "properties": {
+        "id": "JHM-018",
+        "asset_id": "Pylon Station #18 (Span 18-19)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.85,
+        "stationing_m": 850.0,
+        "ndwi_soil_saturation": -0.2026,
+        "ndmi_moisture_index": -0.1251,
+        "ndvi_surface_cover": 0.0966,
+        "ndbi_ground_disturbance": 0.1251,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.981792,
+          25.070195
+        ]
+      },
+      "properties": {
+        "id": "JHM-019",
+        "asset_id": "Pylon Station #19 (Span 19-20)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.9,
+        "stationing_m": 900.0,
+        "ndwi_soil_saturation": -0.2523,
+        "ndmi_moisture_index": -0.0894,
+        "ndvi_surface_cover": 0.1517,
+        "ndbi_ground_disturbance": 0.0894,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.982204,
+          25.069943
+        ]
+      },
+      "properties": {
+        "id": "JHM-020",
+        "asset_id": "Pylon Station #20 (Span 20-21)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 0.95,
+        "stationing_m": 950.0,
+        "ndwi_soil_saturation": -0.2629,
+        "ndmi_moisture_index": -0.0818,
+        "ndvi_surface_cover": 0.1635,
+        "ndbi_ground_disturbance": 0.0818,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.982617,
+          25.069694
+        ]
+      },
+      "properties": {
+        "id": "JHM-021",
+        "asset_id": "Pylon Station #21 (Span 21-22)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.0,
+        "stationing_m": 1000.0,
+        "ndwi_soil_saturation": -0.192,
+        "ndmi_moisture_index": -0.1194,
+        "ndvi_surface_cover": 0.0756,
+        "ndbi_ground_disturbance": 0.1194,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.983037,
+          25.069454
+        ]
+      },
+      "properties": {
+        "id": "JHM-022",
+        "asset_id": "Pylon Station #22 (Span 22-23)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.05,
+        "stationing_m": 1050.0,
+        "ndwi_soil_saturation": -0.1787,
+        "ndmi_moisture_index": -0.1343,
+        "ndvi_surface_cover": 0.0727,
+        "ndbi_ground_disturbance": 0.1343,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.983458,
+          25.069215
+        ]
+      },
+      "properties": {
+        "id": "JHM-023",
+        "asset_id": "Pylon Station #23 (Span 23-24)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.1,
+        "stationing_m": 1100.0,
+        "ndwi_soil_saturation": -0.2496,
+        "ndmi_moisture_index": -0.1499,
+        "ndvi_surface_cover": 0.135,
+        "ndbi_ground_disturbance": 0.1499,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.983878,
+          25.068976
+        ]
+      },
+      "properties": {
+        "id": "JHM-024",
+        "asset_id": "Pylon Station #24 (Span 24-25)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.15,
+        "stationing_m": 1150.0,
+        "ndwi_soil_saturation": -0.221,
+        "ndmi_moisture_index": -0.1324,
+        "ndvi_surface_cover": 0.1138,
+        "ndbi_ground_disturbance": 0.1324,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.984298,
+          25.068737
+        ]
+      },
+      "properties": {
+        "id": "JHM-025",
+        "asset_id": "Pylon Station #25 (Span 25-26)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.2,
+        "stationing_m": 1200.0,
+        "ndwi_soil_saturation": -0.205,
+        "ndmi_moisture_index": -0.0924,
+        "ndvi_surface_cover": 0.0874,
+        "ndbi_ground_disturbance": 0.0924,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.984719,
+          25.068497
+        ]
+      },
+      "properties": {
+        "id": "JHM-026",
+        "asset_id": "Pylon Station #26 (Span 26-27)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.25,
+        "stationing_m": 1250.0,
+        "ndwi_soil_saturation": -0.2928,
+        "ndmi_moisture_index": -0.1157,
+        "ndvi_surface_cover": 0.1865,
+        "ndbi_ground_disturbance": 0.1157,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.985139,
+          25.068258
+        ]
+      },
+      "properties": {
+        "id": "JHM-027",
+        "asset_id": "Pylon Station #27 (Span 27-28)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.3,
+        "stationing_m": 1300.0,
+        "ndwi_soil_saturation": -0.2103,
+        "ndmi_moisture_index": -0.1118,
+        "ndvi_surface_cover": 0.0882,
+        "ndbi_ground_disturbance": 0.1118,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.985542,
+          25.067996
+        ]
+      },
+      "properties": {
+        "id": "JHM-028",
+        "asset_id": "Pylon Station #28 (Span 28-29)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.35,
+        "stationing_m": 1350.0,
+        "ndwi_soil_saturation": -0.2391,
+        "ndmi_moisture_index": -0.1197,
+        "ndvi_surface_cover": 0.1225,
+        "ndbi_ground_disturbance": 0.1197,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.985943,
+          25.06773
+        ]
+      },
+      "properties": {
+        "id": "JHM-029",
+        "asset_id": "Pylon Station #29 (Span 29-30)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.4,
+        "stationing_m": 1400.0,
+        "ndwi_soil_saturation": -0.2634,
+        "ndmi_moisture_index": -0.1608,
+        "ndvi_surface_cover": 0.13,
+        "ndbi_ground_disturbance": 0.1608,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.986343,
+          25.067464
+        ]
+      },
+      "properties": {
+        "id": "JHM-030",
+        "asset_id": "Pylon Station #30 (Span 30-31)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.45,
+        "stationing_m": 1450.0,
+        "ndwi_soil_saturation": -0.2376,
+        "ndmi_moisture_index": -0.1091,
+        "ndvi_surface_cover": 0.1162,
+        "ndbi_ground_disturbance": 0.1091,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.986744,
+          25.067198
+        ]
+      },
+      "properties": {
+        "id": "JHM-031",
+        "asset_id": "Pylon Station #31 (Span 31-32)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.5,
+        "stationing_m": 1500.0,
+        "ndwi_soil_saturation": -0.5016,
+        "ndmi_moisture_index": -0.0764,
+        "ndvi_surface_cover": 0.4269,
+        "ndbi_ground_disturbance": 0.0764,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.987144,
+          25.066932
+        ]
+      },
+      "properties": {
+        "id": "JHM-032",
+        "asset_id": "Pylon Station #32 (Span 32-33)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.55,
+        "stationing_m": 1550.0,
+        "ndwi_soil_saturation": -0.4842,
+        "ndmi_moisture_index": -0.0733,
+        "ndvi_surface_cover": 0.4193,
+        "ndbi_ground_disturbance": 0.0733,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.987545,
+          25.066666
+        ]
+      },
+      "properties": {
+        "id": "JHM-033",
+        "asset_id": "Pylon Station #33 (Span 33-34)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.6,
+        "stationing_m": 1600.0,
+        "ndwi_soil_saturation": -0.4362,
+        "ndmi_moisture_index": -0.1186,
+        "ndvi_surface_cover": 0.3253,
+        "ndbi_ground_disturbance": 0.1186,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.987945,
+          25.066399
+        ]
+      },
+      "properties": {
+        "id": "JHM-034",
+        "asset_id": "Pylon Station #34 (Span 34-35)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.65,
+        "stationing_m": 1650.0,
+        "ndwi_soil_saturation": -0.4394,
+        "ndmi_moisture_index": -0.0967,
+        "ndvi_surface_cover": 0.3335,
+        "ndbi_ground_disturbance": 0.0967,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.988346,
+          25.066133
+        ]
+      },
+      "properties": {
+        "id": "JHM-035",
+        "asset_id": "Pylon Station #35 (Span 35-36)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.7,
+        "stationing_m": 1700.0,
+        "ndwi_soil_saturation": -0.4243,
+        "ndmi_moisture_index": -0.1244,
+        "ndvi_surface_cover": 0.3301,
+        "ndbi_ground_disturbance": 0.1244,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.988746,
+          25.065867
+        ]
+      },
+      "properties": {
+        "id": "JHM-036",
+        "asset_id": "Pylon Station #36 (Span 36-37)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.75,
+        "stationing_m": 1750.0,
+        "ndwi_soil_saturation": -0.232,
+        "ndmi_moisture_index": -0.1287,
+        "ndvi_surface_cover": 0.1337,
+        "ndbi_ground_disturbance": 0.1287,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.989146,
+          25.065601
+        ]
+      },
+      "properties": {
+        "id": "JHM-037",
+        "asset_id": "Pylon Station #37 (Span 37-38)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.8,
+        "stationing_m": 1800.0,
+        "ndwi_soil_saturation": -0.2002,
+        "ndmi_moisture_index": -0.1072,
+        "ndvi_surface_cover": 0.0978,
+        "ndbi_ground_disturbance": 0.1072,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.989547,
+          25.065335
+        ]
+      },
+      "properties": {
+        "id": "JHM-038",
+        "asset_id": "Pylon Station #38 (Span 38-39)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.85,
+        "stationing_m": 1850.0,
+        "ndwi_soil_saturation": -0.2059,
+        "ndmi_moisture_index": -0.111,
+        "ndvi_surface_cover": 0.092,
+        "ndbi_ground_disturbance": 0.111,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.989947,
+          25.065069
+        ]
+      },
+      "properties": {
+        "id": "JHM-039",
+        "asset_id": "Pylon Station #39 (Span 39-40)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.9,
+        "stationing_m": 1900.0,
+        "ndwi_soil_saturation": -0.1969,
+        "ndmi_moisture_index": -0.1453,
+        "ndvi_surface_cover": 0.0872,
+        "ndbi_ground_disturbance": 0.1453,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.990348,
+          25.064803
+        ]
+      },
+      "properties": {
+        "id": "JHM-040",
+        "asset_id": "Pylon Station #40 (Span 40-41)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 1.95,
+        "stationing_m": 1950.0,
+        "ndwi_soil_saturation": -0.1802,
+        "ndmi_moisture_index": -0.1398,
+        "ndvi_surface_cover": 0.0767,
+        "ndbi_ground_disturbance": 0.1398,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.990748,
+          25.064537
+        ]
+      },
+      "properties": {
+        "id": "JHM-041",
+        "asset_id": "Pylon Station #41 (Span 41-42)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.0,
+        "stationing_m": 2000.0,
+        "ndwi_soil_saturation": -0.296,
+        "ndmi_moisture_index": -0.1555,
+        "ndvi_surface_cover": 0.1913,
+        "ndbi_ground_disturbance": 0.1555,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.991149,
+          25.064271
+        ]
+      },
+      "properties": {
+        "id": "JHM-042",
+        "asset_id": "Pylon Station #42 (Span 42-43)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.05,
+        "stationing_m": 2050.0,
+        "ndwi_soil_saturation": -0.2054,
+        "ndmi_moisture_index": -0.1068,
+        "ndvi_surface_cover": 0.0865,
+        "ndbi_ground_disturbance": 0.1068,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.99155,
+          25.064005
+        ]
+      },
+      "properties": {
+        "id": "JHM-043",
+        "asset_id": "Pylon Station #43 (Span 43-44)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.1,
+        "stationing_m": 2100.0,
+        "ndwi_soil_saturation": -0.153,
+        "ndmi_moisture_index": -0.1425,
+        "ndvi_surface_cover": 0.0697,
+        "ndbi_ground_disturbance": 0.1425,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.991958,
+          25.063749
+        ]
+      },
+      "properties": {
+        "id": "JHM-044",
+        "asset_id": "Pylon Station #44 (Span 44-45)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.15,
+        "stationing_m": 2150.0,
+        "ndwi_soil_saturation": -0.2182,
+        "ndmi_moisture_index": -0.1234,
+        "ndvi_surface_cover": 0.11,
+        "ndbi_ground_disturbance": 0.1234,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.992366,
+          25.063492
+        ]
+      },
+      "properties": {
+        "id": "JHM-045",
+        "asset_id": "Pylon Station #45 (Span 45-46)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.2,
+        "stationing_m": 2200.0,
+        "ndwi_soil_saturation": -0.2184,
+        "ndmi_moisture_index": -0.1133,
+        "ndvi_surface_cover": 0.1078,
+        "ndbi_ground_disturbance": 0.1133,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.992774,
+          25.063236
+        ]
+      },
+      "properties": {
+        "id": "JHM-046",
+        "asset_id": "Pylon Station #46 (Span 46-47)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.25,
+        "stationing_m": 2250.0,
+        "ndwi_soil_saturation": -0.3496,
+        "ndmi_moisture_index": -0.12,
+        "ndvi_surface_cover": 0.2372,
+        "ndbi_ground_disturbance": 0.12,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.993181,
+          25.062979
+        ]
+      },
+      "properties": {
+        "id": "JHM-047",
+        "asset_id": "Pylon Station #47 (Span 47-48)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.3,
+        "stationing_m": 2300.0,
+        "ndwi_soil_saturation": -0.2938,
+        "ndmi_moisture_index": -0.1087,
+        "ndvi_surface_cover": 0.1697,
+        "ndbi_ground_disturbance": 0.1087,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.993589,
+          25.062723
+        ]
+      },
+      "properties": {
+        "id": "JHM-048",
+        "asset_id": "Pylon Station #48 (Span 48-49)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.35,
+        "stationing_m": 2350.0,
+        "ndwi_soil_saturation": -0.2936,
+        "ndmi_moisture_index": -0.1161,
+        "ndvi_surface_cover": 0.1952,
+        "ndbi_ground_disturbance": 0.1161,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.993997,
+          25.062466
+        ]
+      },
+      "properties": {
+        "id": "JHM-049",
+        "asset_id": "Pylon Station #49 (Span 49-50)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.4,
+        "stationing_m": 2400.0,
+        "ndwi_soil_saturation": -0.2703,
+        "ndmi_moisture_index": -0.0877,
+        "ndvi_surface_cover": 0.1659,
+        "ndbi_ground_disturbance": 0.0877,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.994405,
+          25.06221
+        ]
+      },
+      "properties": {
+        "id": "JHM-050",
+        "asset_id": "Pylon Station #50 (Span 50-51)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.45,
+        "stationing_m": 2450.0,
+        "ndwi_soil_saturation": -0.2535,
+        "ndmi_moisture_index": -0.1498,
+        "ndvi_surface_cover": 0.1662,
+        "ndbi_ground_disturbance": 0.1498,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.994813,
+          25.061953
+        ]
+      },
+      "properties": {
+        "id": "JHM-051",
+        "asset_id": "Pylon Station #51 (Span 51-52)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.5,
+        "stationing_m": 2500.0,
+        "ndwi_soil_saturation": -0.2121,
+        "ndmi_moisture_index": -0.1043,
+        "ndvi_surface_cover": 0.0977,
+        "ndbi_ground_disturbance": 0.1043,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.995233,
+          25.061713
+        ]
+      },
+      "properties": {
+        "id": "JHM-052",
+        "asset_id": "Pylon Station #52 (Span 52-53)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.55,
+        "stationing_m": 2550.0,
+        "ndwi_soil_saturation": -0.2097,
+        "ndmi_moisture_index": -0.0993,
+        "ndvi_surface_cover": 0.0989,
+        "ndbi_ground_disturbance": 0.0993,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.995654,
+          25.061475
+        ]
+      },
+      "properties": {
+        "id": "JHM-053",
+        "asset_id": "Pylon Station #53 (Span 53-54)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.6,
+        "stationing_m": 2600.0,
+        "ndwi_soil_saturation": -0.1827,
+        "ndmi_moisture_index": -0.1334,
+        "ndvi_surface_cover": 0.0816,
+        "ndbi_ground_disturbance": 0.1334,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.996075,
+          25.061237
+        ]
+      },
+      "properties": {
+        "id": "JHM-054",
+        "asset_id": "Pylon Station #54 (Span 54-55)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.65,
+        "stationing_m": 2650.0,
+        "ndwi_soil_saturation": -0.2103,
+        "ndmi_moisture_index": -0.1375,
+        "ndvi_surface_cover": 0.0991,
+        "ndbi_ground_disturbance": 0.1375,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.996496,
+          25.060999
+        ]
+      },
+      "properties": {
+        "id": "JHM-055",
+        "asset_id": "Pylon Station #55 (Span 55-56)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.7,
+        "stationing_m": 2700.0,
+        "ndwi_soil_saturation": -0.1981,
+        "ndmi_moisture_index": -0.089,
+        "ndvi_surface_cover": 0.1079,
+        "ndbi_ground_disturbance": 0.089,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.996917,
+          25.060761
+        ]
+      },
+      "properties": {
+        "id": "JHM-056",
+        "asset_id": "Pylon Station #56 (Span 56-57)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.75,
+        "stationing_m": 2750.0,
+        "ndwi_soil_saturation": -0.205,
+        "ndmi_moisture_index": -0.1181,
+        "ndvi_surface_cover": 0.1078,
+        "ndbi_ground_disturbance": 0.1181,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.997338,
+          25.060522
+        ]
+      },
+      "properties": {
+        "id": "JHM-057",
+        "asset_id": "Pylon Station #57 (Span 57-58)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.8,
+        "stationing_m": 2800.0,
+        "ndwi_soil_saturation": -0.1862,
+        "ndmi_moisture_index": -0.093,
+        "ndvi_surface_cover": 0.0794,
+        "ndbi_ground_disturbance": 0.093,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.997759,
+          25.060284
+        ]
+      },
+      "properties": {
+        "id": "JHM-058",
+        "asset_id": "Pylon Station #58 (Span 58-59)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.85,
+        "stationing_m": 2850.0,
+        "ndwi_soil_saturation": -0.1958,
+        "ndmi_moisture_index": -0.1129,
+        "ndvi_surface_cover": 0.0693,
+        "ndbi_ground_disturbance": 0.1129,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.998163,
+          25.060022
+        ]
+      },
+      "properties": {
+        "id": "JHM-059",
+        "asset_id": "Pylon Station #59 (Span 59-60)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.9,
+        "stationing_m": 2900.0,
+        "ndwi_soil_saturation": -0.3138,
+        "ndmi_moisture_index": -0.181,
+        "ndvi_surface_cover": 0.2261,
+        "ndbi_ground_disturbance": 0.181,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.998567,
+          25.059761
+        ]
+      },
+      "properties": {
+        "id": "JHM-060",
+        "asset_id": "Pylon Station #60 (Span 60-61)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 2.95,
+        "stationing_m": 2950.0,
+        "ndwi_soil_saturation": -0.2286,
+        "ndmi_moisture_index": -0.1175,
+        "ndvi_surface_cover": 0.13,
+        "ndbi_ground_disturbance": 0.1175,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.998971,
+          25.059499
+        ]
+      },
+      "properties": {
+        "id": "JHM-061",
+        "asset_id": "Pylon Station #61 (Span 61-62)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.0,
+        "stationing_m": 3000.0,
+        "ndwi_soil_saturation": -0.2046,
+        "ndmi_moisture_index": -0.1185,
+        "ndvi_surface_cover": 0.1019,
+        "ndbi_ground_disturbance": 0.1185,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.999376,
+          25.059238
+        ]
+      },
+      "properties": {
+        "id": "JHM-062",
+        "asset_id": "Pylon Station #62 (Span 62-63)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.05,
+        "stationing_m": 3050.0,
+        "ndwi_soil_saturation": -0.1985,
+        "ndmi_moisture_index": -0.1125,
+        "ndvi_surface_cover": 0.118,
+        "ndbi_ground_disturbance": 0.1125,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.99978,
+          25.058977
+        ]
+      },
+      "properties": {
+        "id": "JHM-063",
+        "asset_id": "Pylon Station #63 (Span 63-64)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.1,
+        "stationing_m": 3100.0,
+        "ndwi_soil_saturation": -0.1867,
+        "ndmi_moisture_index": -0.1145,
+        "ndvi_surface_cover": 0.0934,
+        "ndbi_ground_disturbance": 0.1145,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.000184,
+          25.058715
+        ]
+      },
+      "properties": {
+        "id": "JHM-064",
+        "asset_id": "Pylon Station #64 (Span 64-65)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.15,
+        "stationing_m": 3150.0,
+        "ndwi_soil_saturation": -0.1156,
+        "ndmi_moisture_index": -0.0862,
+        "ndvi_surface_cover": 0.061,
+        "ndbi_ground_disturbance": 0.0862,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.000588,
+          25.058454
+        ]
+      },
+      "properties": {
+        "id": "JHM-065",
+        "asset_id": "Pylon Station #65 (Span 65-66)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.2,
+        "stationing_m": 3200.0,
+        "ndwi_soil_saturation": -0.2046,
+        "ndmi_moisture_index": -0.1197,
+        "ndvi_surface_cover": 0.101,
+        "ndbi_ground_disturbance": 0.1197,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.000992,
+          25.058193
+        ]
+      },
+      "properties": {
+        "id": "JHM-066",
+        "asset_id": "Pylon Station #66 (Span 66-67)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.25,
+        "stationing_m": 3250.0,
+        "ndwi_soil_saturation": -0.2195,
+        "ndmi_moisture_index": -0.1145,
+        "ndvi_surface_cover": 0.1182,
+        "ndbi_ground_disturbance": 0.1145,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.001396,
+          25.057931
+        ]
+      },
+      "properties": {
+        "id": "JHM-067",
+        "asset_id": "Pylon Station #67 (Span 67-68)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.3,
+        "stationing_m": 3300.0,
+        "ndwi_soil_saturation": -0.2727,
+        "ndmi_moisture_index": -0.111,
+        "ndvi_surface_cover": 0.1728,
+        "ndbi_ground_disturbance": 0.111,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.001801,
+          25.05767
+        ]
+      },
+      "properties": {
+        "id": "JHM-068",
+        "asset_id": "Pylon Station #68 (Span 68-69)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.35,
+        "stationing_m": 3350.0,
+        "ndwi_soil_saturation": -0.2985,
+        "ndmi_moisture_index": -0.1165,
+        "ndvi_surface_cover": 0.187,
+        "ndbi_ground_disturbance": 0.1165,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.002205,
+          25.057408
+        ]
+      },
+      "properties": {
+        "id": "JHM-069",
+        "asset_id": "Pylon Station #69 (Span 69-70)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.4,
+        "stationing_m": 3400.0,
+        "ndwi_soil_saturation": -0.2381,
+        "ndmi_moisture_index": -0.1126,
+        "ndvi_surface_cover": 0.1377,
+        "ndbi_ground_disturbance": 0.1126,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.002609,
+          25.057147
+        ]
+      },
+      "properties": {
+        "id": "JHM-070",
+        "asset_id": "Pylon Station #70 (Span 70-71)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.45,
+        "stationing_m": 3450.0,
+        "ndwi_soil_saturation": -0.2561,
+        "ndmi_moisture_index": -0.1327,
+        "ndvi_surface_cover": 0.1465,
+        "ndbi_ground_disturbance": 0.1327,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.003013,
+          25.056886
+        ]
+      },
+      "properties": {
+        "id": "JHM-071",
+        "asset_id": "Pylon Station #71 (Span 71-72)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.5,
+        "stationing_m": 3500.0,
+        "ndwi_soil_saturation": -0.209,
+        "ndmi_moisture_index": -0.103,
+        "ndvi_surface_cover": 0.1049,
+        "ndbi_ground_disturbance": 0.103,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.00342,
+          25.056628
+        ]
+      },
+      "properties": {
+        "id": "JHM-072",
+        "asset_id": "Pylon Station #72 (Span 72-73)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.55,
+        "stationing_m": 3550.0,
+        "ndwi_soil_saturation": -0.1763,
+        "ndmi_moisture_index": -0.0644,
+        "ndvi_surface_cover": 0.0898,
+        "ndbi_ground_disturbance": 0.0644,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.003839,
+          25.056387
+        ]
+      },
+      "properties": {
+        "id": "JHM-073",
+        "asset_id": "Pylon Station #73 (Span 73-74)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.6,
+        "stationing_m": 3600.0,
+        "ndwi_soil_saturation": -0.203,
+        "ndmi_moisture_index": -0.1471,
+        "ndvi_surface_cover": 0.0905,
+        "ndbi_ground_disturbance": 0.1471,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.004258,
+          25.056146
+        ]
+      },
+      "properties": {
+        "id": "JHM-074",
+        "asset_id": "Pylon Station #74 (Span 74-75)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.65,
+        "stationing_m": 3650.0,
+        "ndwi_soil_saturation": -0.2752,
+        "ndmi_moisture_index": -0.1137,
+        "ndvi_surface_cover": 0.1795,
+        "ndbi_ground_disturbance": 0.1137,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.004678,
+          25.055905
+        ]
+      },
+      "properties": {
+        "id": "JHM-075",
+        "asset_id": "Pylon Station #75 (Span 75-76)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.7,
+        "stationing_m": 3700.0,
+        "ndwi_soil_saturation": -0.1864,
+        "ndmi_moisture_index": -0.1376,
+        "ndvi_surface_cover": 0.0803,
+        "ndbi_ground_disturbance": 0.1376,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.005097,
+          25.055664
+        ]
+      },
+      "properties": {
+        "id": "JHM-076",
+        "asset_id": "Pylon Station #76 (Span 76-77)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.75,
+        "stationing_m": 3750.0,
+        "ndwi_soil_saturation": -0.1926,
+        "ndmi_moisture_index": -0.1559,
+        "ndvi_surface_cover": 0.092,
+        "ndbi_ground_disturbance": 0.1559,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.005516,
+          25.055424
+        ]
+      },
+      "properties": {
+        "id": "JHM-077",
+        "asset_id": "Pylon Station #77 (Span 77-78)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.8,
+        "stationing_m": 3800.0,
+        "ndwi_soil_saturation": -0.205,
+        "ndmi_moisture_index": -0.1075,
+        "ndvi_surface_cover": 0.1109,
+        "ndbi_ground_disturbance": 0.1075,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.005935,
+          25.055183
+        ]
+      },
+      "properties": {
+        "id": "JHM-078",
+        "asset_id": "Pylon Station #78 (Span 78-79)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.85,
+        "stationing_m": 3850.0,
+        "ndwi_soil_saturation": -0.2139,
+        "ndmi_moisture_index": -0.1086,
+        "ndvi_surface_cover": 0.1105,
+        "ndbi_ground_disturbance": 0.1086,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.006361,
+          25.054952
+        ]
+      },
+      "properties": {
+        "id": "JHM-079",
+        "asset_id": "Pylon Station #79 (Span 79-80)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.9,
+        "stationing_m": 3900.0,
+        "ndwi_soil_saturation": -0.2016,
+        "ndmi_moisture_index": -0.0731,
+        "ndvi_surface_cover": 0.0848,
+        "ndbi_ground_disturbance": 0.0731,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.006798,
+          25.05474
+        ]
+      },
+      "properties": {
+        "id": "JHM-080",
+        "asset_id": "Pylon Station #80 (Span 80-81)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 3.95,
+        "stationing_m": 3950.0,
+        "ndwi_soil_saturation": -0.2197,
+        "ndmi_moisture_index": -0.1621,
+        "ndvi_surface_cover": 0.1005,
+        "ndbi_ground_disturbance": 0.1621,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.007236,
+          25.054528
+        ]
+      },
+      "properties": {
+        "id": "JHM-081",
+        "asset_id": "Pylon Station #81 (Span 81-82)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.0,
+        "stationing_m": 4000.0,
+        "ndwi_soil_saturation": -0.1895,
+        "ndmi_moisture_index": -0.1287,
+        "ndvi_surface_cover": 0.088,
+        "ndbi_ground_disturbance": 0.1287,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.007674,
+          25.054317
+        ]
+      },
+      "properties": {
+        "id": "JHM-082",
+        "asset_id": "Pylon Station #82 (Span 82-83)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.05,
+        "stationing_m": 4050.0,
+        "ndwi_soil_saturation": -0.2133,
+        "ndmi_moisture_index": -0.1034,
+        "ndvi_surface_cover": 0.1085,
+        "ndbi_ground_disturbance": 0.1034,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.008112,
+          25.054105
+        ]
+      },
+      "properties": {
+        "id": "JHM-083",
+        "asset_id": "Pylon Station #83 (Span 83-84)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.1,
+        "stationing_m": 4100.0,
+        "ndwi_soil_saturation": -0.1973,
+        "ndmi_moisture_index": -0.1298,
+        "ndvi_surface_cover": 0.0992,
+        "ndbi_ground_disturbance": 0.1298,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.00855,
+          25.053893
+        ]
+      },
+      "properties": {
+        "id": "JHM-084",
+        "asset_id": "Pylon Station #84 (Span 84-85)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.15,
+        "stationing_m": 4150.0,
+        "ndwi_soil_saturation": -0.207,
+        "ndmi_moisture_index": -0.1284,
+        "ndvi_surface_cover": 0.1087,
+        "ndbi_ground_disturbance": 0.1284,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.008987,
+          25.053681
+        ]
+      },
+      "properties": {
+        "id": "JHM-085",
+        "asset_id": "Pylon Station #85 (Span 85-86)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.2,
+        "stationing_m": 4200.0,
+        "ndwi_soil_saturation": -0.2135,
+        "ndmi_moisture_index": -0.1272,
+        "ndvi_surface_cover": 0.1107,
+        "ndbi_ground_disturbance": 0.1272,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.009425,
+          25.05347
+        ]
+      },
+      "properties": {
+        "id": "JHM-086",
+        "asset_id": "Pylon Station #86 (Span 86-87)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.25,
+        "stationing_m": 4250.0,
+        "ndwi_soil_saturation": -0.2147,
+        "ndmi_moisture_index": -0.1128,
+        "ndvi_surface_cover": 0.1058,
+        "ndbi_ground_disturbance": 0.1128,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.009241,
+          25.053254
+        ]
+      },
+      "properties": {
+        "id": "JHM-087",
+        "asset_id": "Pylon Station #87 (Span 87-88)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.3,
+        "stationing_m": 4300.0,
+        "ndwi_soil_saturation": -0.1683,
+        "ndmi_moisture_index": -0.1154,
+        "ndvi_surface_cover": 0.0734,
+        "ndbi_ground_disturbance": 0.1154,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.008807,
+          25.053037
+        ]
+      },
+      "properties": {
+        "id": "JHM-088",
+        "asset_id": "Pylon Station #88 (Span 88-89)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.35,
+        "stationing_m": 4350.0,
+        "ndwi_soil_saturation": -0.1868,
+        "ndmi_moisture_index": -0.1205,
+        "ndvi_surface_cover": 0.095,
+        "ndbi_ground_disturbance": 0.1205,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.008373,
+          25.052819
+        ]
+      },
+      "properties": {
+        "id": "JHM-089",
+        "asset_id": "Pylon Station #89 (Span 89-90)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.4,
+        "stationing_m": 4400.0,
+        "ndwi_soil_saturation": -0.1695,
+        "ndmi_moisture_index": -0.1163,
+        "ndvi_surface_cover": 0.0765,
+        "ndbi_ground_disturbance": 0.1163,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.007938,
+          25.052602
+        ]
+      },
+      "properties": {
+        "id": "JHM-090",
+        "asset_id": "Pylon Station #90 (Span 90-91)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.45,
+        "stationing_m": 4450.0,
+        "ndwi_soil_saturation": -0.1964,
+        "ndmi_moisture_index": -0.1215,
+        "ndvi_surface_cover": 0.0845,
+        "ndbi_ground_disturbance": 0.1215,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.007504,
+          25.052384
+        ]
+      },
+      "properties": {
+        "id": "JHM-091",
+        "asset_id": "Pylon Station #91 (Span 91-92)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.5,
+        "stationing_m": 4500.0,
+        "ndwi_soil_saturation": -0.1831,
+        "ndmi_moisture_index": -0.129,
+        "ndvi_surface_cover": 0.0808,
+        "ndbi_ground_disturbance": 0.129,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.007069,
+          25.052167
+        ]
+      },
+      "properties": {
+        "id": "JHM-092",
+        "asset_id": "Pylon Station #92 (Span 92-93)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.55,
+        "stationing_m": 4550.0,
+        "ndwi_soil_saturation": -0.1823,
+        "ndmi_moisture_index": -0.1448,
+        "ndvi_surface_cover": 0.0799,
+        "ndbi_ground_disturbance": 0.1448,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.006635,
+          25.05195
+        ]
+      },
+      "properties": {
+        "id": "JHM-093",
+        "asset_id": "Pylon Station #93 (Span 93-94)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.6,
+        "stationing_m": 4600.0,
+        "ndwi_soil_saturation": -0.2278,
+        "ndmi_moisture_index": -0.1738,
+        "ndvi_surface_cover": 0.1159,
+        "ndbi_ground_disturbance": 0.1738,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.006201,
+          25.051732
+        ]
+      },
+      "properties": {
+        "id": "JHM-094",
+        "asset_id": "Pylon Station #94 (Span 94-95)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.65,
+        "stationing_m": 4650.0,
+        "ndwi_soil_saturation": -0.1921,
+        "ndmi_moisture_index": -0.1459,
+        "ndvi_surface_cover": 0.0922,
+        "ndbi_ground_disturbance": 0.1459,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.005766,
+          25.051515
+        ]
+      },
+      "properties": {
+        "id": "JHM-095",
+        "asset_id": "Pylon Station #95 (Span 95-96)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.7,
+        "stationing_m": 4700.0,
+        "ndwi_soil_saturation": -0.2331,
+        "ndmi_moisture_index": -0.1833,
+        "ndvi_surface_cover": 0.1335,
+        "ndbi_ground_disturbance": 0.1833,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.005332,
+          25.051297
+        ]
+      },
+      "properties": {
+        "id": "JHM-096",
+        "asset_id": "Pylon Station #96 (Span 96-97)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.75,
+        "stationing_m": 4750.0,
+        "ndwi_soil_saturation": -0.2008,
+        "ndmi_moisture_index": -0.1464,
+        "ndvi_surface_cover": 0.0951,
+        "ndbi_ground_disturbance": 0.1464,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.004897,
+          25.05108
+        ]
+      },
+      "properties": {
+        "id": "JHM-097",
+        "asset_id": "Pylon Station #97 (Span 97-98)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.8,
+        "stationing_m": 4800.0,
+        "ndwi_soil_saturation": -0.2182,
+        "ndmi_moisture_index": -0.134,
+        "ndvi_surface_cover": 0.124,
+        "ndbi_ground_disturbance": 0.134,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.004463,
+          25.050862
+        ]
+      },
+      "properties": {
+        "id": "JHM-098",
+        "asset_id": "Pylon Station #98 (Span 98-99)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.85,
+        "stationing_m": 4850.0,
+        "ndwi_soil_saturation": -0.1988,
+        "ndmi_moisture_index": -0.1408,
+        "ndvi_surface_cover": 0.0919,
+        "ndbi_ground_disturbance": 0.1408,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.004029,
+          25.050645
+        ]
+      },
+      "properties": {
+        "id": "JHM-099",
+        "asset_id": "Pylon Station #99 (Span 99-100)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.9,
+        "stationing_m": 4900.0,
+        "ndwi_soil_saturation": -0.2003,
+        "ndmi_moisture_index": -0.1341,
+        "ndvi_surface_cover": 0.0952,
+        "ndbi_ground_disturbance": 0.1341,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.003594,
+          25.050428
+        ]
+      },
+      "properties": {
+        "id": "JHM-100",
+        "asset_id": "Pylon Station #100 (Span 100-101)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 4.95,
+        "stationing_m": 4950.0,
+        "ndwi_soil_saturation": -0.187,
+        "ndmi_moisture_index": -0.1309,
+        "ndvi_surface_cover": 0.0929,
+        "ndbi_ground_disturbance": 0.1309,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.00316,
+          25.05021
+        ]
+      },
+      "properties": {
+        "id": "JHM-101",
+        "asset_id": "Pylon Station #101 (Span 101-102)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.0,
+        "stationing_m": 5000.0,
+        "ndwi_soil_saturation": -0.1893,
+        "ndmi_moisture_index": -0.1197,
+        "ndvi_surface_cover": 0.086,
+        "ndbi_ground_disturbance": 0.1197,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.002726,
+          25.049993
+        ]
+      },
+      "properties": {
+        "id": "JHM-102",
+        "asset_id": "Pylon Station #102 (Span 102-103)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.05,
+        "stationing_m": 5050.0,
+        "ndwi_soil_saturation": -0.1841,
+        "ndmi_moisture_index": -0.1249,
+        "ndvi_surface_cover": 0.0947,
+        "ndbi_ground_disturbance": 0.1249,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.002291,
+          25.049775
+        ]
+      },
+      "properties": {
+        "id": "JHM-103",
+        "asset_id": "Pylon Station #103 (Span 103-104)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.1,
+        "stationing_m": 5100.0,
+        "ndwi_soil_saturation": -0.174,
+        "ndmi_moisture_index": -0.1159,
+        "ndvi_surface_cover": 0.073,
+        "ndbi_ground_disturbance": 0.1159,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.001857,
+          25.049579
+        ]
+      },
+      "properties": {
+        "id": "JHM-104",
+        "asset_id": "Pylon Station #104 (Span 104-105)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.15,
+        "stationing_m": 5150.0,
+        "ndwi_soil_saturation": -0.24,
+        "ndmi_moisture_index": -0.1065,
+        "ndvi_surface_cover": 0.1277,
+        "ndbi_ground_disturbance": 0.1065,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.001437,
+          25.049818
+        ]
+      },
+      "properties": {
+        "id": "JHM-105",
+        "asset_id": "Pylon Station #105 (Span 105-106)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.2,
+        "stationing_m": 5200.0,
+        "ndwi_soil_saturation": -0.2193,
+        "ndmi_moisture_index": -0.1415,
+        "ndvi_surface_cover": 0.1127,
+        "ndbi_ground_disturbance": 0.1415,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.001016,
+          25.050057
+        ]
+      },
+      "properties": {
+        "id": "JHM-106",
+        "asset_id": "Pylon Station #106 (Span 106-107)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.25,
+        "stationing_m": 5250.0,
+        "ndwi_soil_saturation": -0.2123,
+        "ndmi_moisture_index": -0.1198,
+        "ndvi_surface_cover": 0.1084,
+        "ndbi_ground_disturbance": 0.1198,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.000595,
+          25.050295
+        ]
+      },
+      "properties": {
+        "id": "JHM-107",
+        "asset_id": "Pylon Station #107 (Span 107-108)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.3,
+        "stationing_m": 5300.0,
+        "ndwi_soil_saturation": -0.2006,
+        "ndmi_moisture_index": -0.0301,
+        "ndvi_surface_cover": 0.1171,
+        "ndbi_ground_disturbance": 0.0301,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.000175,
+          25.050534
+        ]
+      },
+      "properties": {
+        "id": "JHM-108",
+        "asset_id": "Pylon Station #108 (Span 108-109)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.35,
+        "stationing_m": 5350.0,
+        "ndwi_soil_saturation": -0.3402,
+        "ndmi_moisture_index": -0.1528,
+        "ndvi_surface_cover": 0.2266,
+        "ndbi_ground_disturbance": 0.1528,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.999754,
+          25.050773
+        ]
+      },
+      "properties": {
+        "id": "JHM-109",
+        "asset_id": "Pylon Station #109 (Span 109-110)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.4,
+        "stationing_m": 5400.0,
+        "ndwi_soil_saturation": -0.3359,
+        "ndmi_moisture_index": -0.1628,
+        "ndvi_surface_cover": 0.2241,
+        "ndbi_ground_disturbance": 0.1628,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.999334,
+          25.051012
+        ]
+      },
+      "properties": {
+        "id": "JHM-110",
+        "asset_id": "Pylon Station #110 (Span 110-111)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.45,
+        "stationing_m": 5450.0,
+        "ndwi_soil_saturation": -0.2962,
+        "ndmi_moisture_index": -0.1485,
+        "ndvi_surface_cover": 0.1922,
+        "ndbi_ground_disturbance": 0.1485,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.998913,
+          25.05125
+        ]
+      },
+      "properties": {
+        "id": "JHM-111",
+        "asset_id": "Pylon Station #111 (Span 111-112)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.5,
+        "stationing_m": 5500.0,
+        "ndwi_soil_saturation": -0.2245,
+        "ndmi_moisture_index": -0.1342,
+        "ndvi_surface_cover": 0.1167,
+        "ndbi_ground_disturbance": 0.1342,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.998492,
+          25.051489
+        ]
+      },
+      "properties": {
+        "id": "JHM-112",
+        "asset_id": "Pylon Station #112 (Span 112-113)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.55,
+        "stationing_m": 5550.0,
+        "ndwi_soil_saturation": -0.2967,
+        "ndmi_moisture_index": -0.1384,
+        "ndvi_surface_cover": 0.2041,
+        "ndbi_ground_disturbance": 0.1384,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.998076,
+          25.051734
+        ]
+      },
+      "properties": {
+        "id": "JHM-113",
+        "asset_id": "Pylon Station #113 (Span 113-114)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.6,
+        "stationing_m": 5600.0,
+        "ndwi_soil_saturation": -0.3026,
+        "ndmi_moisture_index": -0.1616,
+        "ndvi_surface_cover": 0.1989,
+        "ndbi_ground_disturbance": 0.1616,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.997665,
+          25.051986
+        ]
+      },
+      "properties": {
+        "id": "JHM-114",
+        "asset_id": "Pylon Station #114 (Span 114-115)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.65,
+        "stationing_m": 5650.0,
+        "ndwi_soil_saturation": -0.1907,
+        "ndmi_moisture_index": -0.1185,
+        "ndvi_surface_cover": 0.0947,
+        "ndbi_ground_disturbance": 0.1185,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.997254,
+          25.052238
+        ]
+      },
+      "properties": {
+        "id": "JHM-115",
+        "asset_id": "Pylon Station #115 (Span 115-116)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.7,
+        "stationing_m": 5700.0,
+        "ndwi_soil_saturation": -0.1779,
+        "ndmi_moisture_index": -0.1308,
+        "ndvi_surface_cover": 0.0794,
+        "ndbi_ground_disturbance": 0.1308,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.996842,
+          25.05249
+        ]
+      },
+      "properties": {
+        "id": "JHM-116",
+        "asset_id": "Pylon Station #116 (Span 116-117)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.75,
+        "stationing_m": 5750.0,
+        "ndwi_soil_saturation": -0.1747,
+        "ndmi_moisture_index": -0.121,
+        "ndvi_surface_cover": 0.0778,
+        "ndbi_ground_disturbance": 0.121,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.996431,
+          25.052742
+        ]
+      },
+      "properties": {
+        "id": "JHM-117",
+        "asset_id": "Pylon Station #117 (Span 117-118)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.8,
+        "stationing_m": 5800.0,
+        "ndwi_soil_saturation": -0.205,
+        "ndmi_moisture_index": -0.1314,
+        "ndvi_surface_cover": 0.096,
+        "ndbi_ground_disturbance": 0.1314,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.99602,
+          25.052994
+        ]
+      },
+      "properties": {
+        "id": "JHM-118",
+        "asset_id": "Pylon Station #118 (Span 118-119)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.85,
+        "stationing_m": 5850.0,
+        "ndwi_soil_saturation": -0.2118,
+        "ndmi_moisture_index": -0.119,
+        "ndvi_surface_cover": 0.1146,
+        "ndbi_ground_disturbance": 0.119,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.995609,
+          25.053246
+        ]
+      },
+      "properties": {
+        "id": "JHM-119",
+        "asset_id": "Pylon Station #119 (Span 119-120)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.9,
+        "stationing_m": 5900.0,
+        "ndwi_soil_saturation": -0.1871,
+        "ndmi_moisture_index": -0.1279,
+        "ndvi_surface_cover": 0.086,
+        "ndbi_ground_disturbance": 0.1279,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.995198,
+          25.053499
+        ]
+      },
+      "properties": {
+        "id": "JHM-120",
+        "asset_id": "Pylon Station #120 (Span 120-121)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 5.95,
+        "stationing_m": 5950.0,
+        "ndwi_soil_saturation": -0.1768,
+        "ndmi_moisture_index": -0.1002,
+        "ndvi_surface_cover": 0.0893,
+        "ndbi_ground_disturbance": 0.1002,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.994791,
+          25.053757
+        ]
+      },
+      "properties": {
+        "id": "JHM-121",
+        "asset_id": "Pylon Station #121 (Span 121-122)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.0,
+        "stationing_m": 6000.0,
+        "ndwi_soil_saturation": -0.2502,
+        "ndmi_moisture_index": -0.1119,
+        "ndvi_surface_cover": 0.1423,
+        "ndbi_ground_disturbance": 0.1119,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.994384,
+          25.054015
+        ]
+      },
+      "properties": {
+        "id": "JHM-122",
+        "asset_id": "Pylon Station #122 (Span 122-123)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.05,
+        "stationing_m": 6050.0,
+        "ndwi_soil_saturation": -0.2018,
+        "ndmi_moisture_index": -0.1338,
+        "ndvi_surface_cover": 0.0965,
+        "ndbi_ground_disturbance": 0.1338,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.993977,
+          25.054273
+        ]
+      },
+      "properties": {
+        "id": "JHM-123",
+        "asset_id": "Pylon Station #123 (Span 123-124)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.1,
+        "stationing_m": 6100.0,
+        "ndwi_soil_saturation": -0.1951,
+        "ndmi_moisture_index": -0.1334,
+        "ndvi_surface_cover": 0.0969,
+        "ndbi_ground_disturbance": 0.1334,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.99357,
+          25.054531
+        ]
+      },
+      "properties": {
+        "id": "JHM-124",
+        "asset_id": "Pylon Station #124 (Span 124-125)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.15,
+        "stationing_m": 6150.0,
+        "ndwi_soil_saturation": -0.1735,
+        "ndmi_moisture_index": -0.1342,
+        "ndvi_surface_cover": 0.0735,
+        "ndbi_ground_disturbance": 0.1342,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.993164,
+          25.054789
+        ]
+      },
+      "properties": {
+        "id": "JHM-125",
+        "asset_id": "Pylon Station #125 (Span 125-126)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.2,
+        "stationing_m": 6200.0,
+        "ndwi_soil_saturation": -0.1741,
+        "ndmi_moisture_index": -0.1312,
+        "ndvi_surface_cover": 0.0797,
+        "ndbi_ground_disturbance": 0.1312,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.992757,
+          25.055047
+        ]
+      },
+      "properties": {
+        "id": "JHM-126",
+        "asset_id": "Pylon Station #126 (Span 126-127)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.25,
+        "stationing_m": 6250.0,
+        "ndwi_soil_saturation": -0.3658,
+        "ndmi_moisture_index": -0.0814,
+        "ndvi_surface_cover": 0.2875,
+        "ndbi_ground_disturbance": 0.0814,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.99235,
+          25.055304
+        ]
+      },
+      "properties": {
+        "id": "JHM-127",
+        "asset_id": "Pylon Station #127 (Span 127-128)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.3,
+        "stationing_m": 6300.0,
+        "ndwi_soil_saturation": -0.3872,
+        "ndmi_moisture_index": -0.0843,
+        "ndvi_surface_cover": 0.3024,
+        "ndbi_ground_disturbance": 0.0843,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.991933,
+          25.055549
+        ]
+      },
+      "properties": {
+        "id": "JHM-128",
+        "asset_id": "Pylon Station #128 (Span 128-129)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.35,
+        "stationing_m": 6350.0,
+        "ndwi_soil_saturation": -0.3756,
+        "ndmi_moisture_index": -0.1444,
+        "ndvi_surface_cover": 0.3129,
+        "ndbi_ground_disturbance": 0.1444,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.991514,
+          25.055789
+        ]
+      },
+      "properties": {
+        "id": "JHM-129",
+        "asset_id": "Pylon Station #129 (Span 129-130)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.4,
+        "stationing_m": 6400.0,
+        "ndwi_soil_saturation": -0.358,
+        "ndmi_moisture_index": -0.1386,
+        "ndvi_surface_cover": 0.2664,
+        "ndbi_ground_disturbance": 0.1386,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.991095,
+          25.05603
+        ]
+      },
+      "properties": {
+        "id": "JHM-130",
+        "asset_id": "Pylon Station #130 (Span 130-131)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.45,
+        "stationing_m": 6450.0,
+        "ndwi_soil_saturation": -0.3516,
+        "ndmi_moisture_index": -0.1118,
+        "ndvi_surface_cover": 0.2549,
+        "ndbi_ground_disturbance": 0.1118,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.990675,
+          25.056271
+        ]
+      },
+      "properties": {
+        "id": "JHM-131",
+        "asset_id": "Pylon Station #131 (Span 131-132)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.5,
+        "stationing_m": 6500.0,
+        "ndwi_soil_saturation": -0.3298,
+        "ndmi_moisture_index": -0.1144,
+        "ndvi_surface_cover": 0.2233,
+        "ndbi_ground_disturbance": 0.1144,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.990256,
+          25.056511
+        ]
+      },
+      "properties": {
+        "id": "JHM-132",
+        "asset_id": "Pylon Station #132 (Span 132-133)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.55,
+        "stationing_m": 6550.0,
+        "ndwi_soil_saturation": -0.4273,
+        "ndmi_moisture_index": -0.0834,
+        "ndvi_surface_cover": 0.3671,
+        "ndbi_ground_disturbance": 0.0834,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.989836,
+          25.056752
+        ]
+      },
+      "properties": {
+        "id": "JHM-133",
+        "asset_id": "Pylon Station #133 (Span 133-134)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.6,
+        "stationing_m": 6600.0,
+        "ndwi_soil_saturation": -0.3741,
+        "ndmi_moisture_index": -0.0995,
+        "ndvi_surface_cover": 0.3004,
+        "ndbi_ground_disturbance": 0.0995,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.989417,
+          25.056992
+        ]
+      },
+      "properties": {
+        "id": "JHM-134",
+        "asset_id": "Pylon Station #134 (Span 134-135)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.65,
+        "stationing_m": 6650.0,
+        "ndwi_soil_saturation": -0.4199,
+        "ndmi_moisture_index": -0.1264,
+        "ndvi_surface_cover": 0.3694,
+        "ndbi_ground_disturbance": 0.1264,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.988997,
+          25.057233
+        ]
+      },
+      "properties": {
+        "id": "JHM-135",
+        "asset_id": "Pylon Station #135 (Span 135-136)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.7,
+        "stationing_m": 6700.0,
+        "ndwi_soil_saturation": -0.1175,
+        "ndmi_moisture_index": 0.0175,
+        "ndvi_surface_cover": 0.0685,
+        "ndbi_ground_disturbance": -0.0175,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.988575,
+          25.05747
+        ]
+      },
+      "properties": {
+        "id": "JHM-136",
+        "asset_id": "Pylon Station #136 (Span 136-137)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.75,
+        "stationing_m": 6750.0,
+        "ndwi_soil_saturation": -0.4541,
+        "ndmi_moisture_index": -0.0653,
+        "ndvi_surface_cover": 0.4134,
+        "ndbi_ground_disturbance": 0.0653,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.988154,
+          25.057707
+        ]
+      },
+      "properties": {
+        "id": "JHM-137",
+        "asset_id": "Pylon Station #137 (Span 137-138)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.8,
+        "stationing_m": 6800.0,
+        "ndwi_soil_saturation": -0.3894,
+        "ndmi_moisture_index": -0.0563,
+        "ndvi_surface_cover": 0.3092,
+        "ndbi_ground_disturbance": 0.0563,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.987732,
+          25.057943
+        ]
+      },
+      "properties": {
+        "id": "JHM-138",
+        "asset_id": "Pylon Station #138 (Span 138-139)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.85,
+        "stationing_m": 6850.0,
+        "ndwi_soil_saturation": -0.2989,
+        "ndmi_moisture_index": -0.0823,
+        "ndvi_surface_cover": 0.204,
+        "ndbi_ground_disturbance": 0.0823,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.98731,
+          25.05818
+        ]
+      },
+      "properties": {
+        "id": "JHM-139",
+        "asset_id": "Pylon Station #139 (Span 139-140)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.9,
+        "stationing_m": 6900.0,
+        "ndwi_soil_saturation": -0.2549,
+        "ndmi_moisture_index": -0.1132,
+        "ndvi_surface_cover": 0.1482,
+        "ndbi_ground_disturbance": 0.1132,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.986888,
+          25.058417
+        ]
+      },
+      "properties": {
+        "id": "JHM-140",
+        "asset_id": "Pylon Station #140 (Span 140-141)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 6.95,
+        "stationing_m": 6950.0,
+        "ndwi_soil_saturation": -0.2348,
+        "ndmi_moisture_index": -0.1467,
+        "ndvi_surface_cover": 0.1262,
+        "ndbi_ground_disturbance": 0.1467,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.986466,
+          25.058654
+        ]
+      },
+      "properties": {
+        "id": "JHM-141",
+        "asset_id": "Pylon Station #141 (Span 141-142)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.0,
+        "stationing_m": 7000.0,
+        "ndwi_soil_saturation": -0.2861,
+        "ndmi_moisture_index": -0.1403,
+        "ndvi_surface_cover": 0.1789,
+        "ndbi_ground_disturbance": 0.1403,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.986048,
+          25.058897
+        ]
+      },
+      "properties": {
+        "id": "JHM-142",
+        "asset_id": "Pylon Station #142 (Span 142-143)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.05,
+        "stationing_m": 7050.0,
+        "ndwi_soil_saturation": -0.2913,
+        "ndmi_moisture_index": -0.1221,
+        "ndvi_surface_cover": 0.1737,
+        "ndbi_ground_disturbance": 0.1221,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.985664,
+          25.059182
+        ]
+      },
+      "properties": {
+        "id": "JHM-143",
+        "asset_id": "Pylon Station #143 (Span 143-144)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.1,
+        "stationing_m": 7100.0,
+        "ndwi_soil_saturation": -0.428,
+        "ndmi_moisture_index": -0.0948,
+        "ndvi_surface_cover": 0.3672,
+        "ndbi_ground_disturbance": 0.0948,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.985279,
+          25.059466
+        ]
+      },
+      "properties": {
+        "id": "JHM-144",
+        "asset_id": "Pylon Station #144 (Span 144-145)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.15,
+        "stationing_m": 7150.0,
+        "ndwi_soil_saturation": -0.2667,
+        "ndmi_moisture_index": -0.074,
+        "ndvi_surface_cover": 0.1549,
+        "ndbi_ground_disturbance": 0.074,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.984894,
+          25.059751
+        ]
+      },
+      "properties": {
+        "id": "JHM-145",
+        "asset_id": "Pylon Station #145 (Span 145-146)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.2,
+        "stationing_m": 7200.0,
+        "ndwi_soil_saturation": -0.207,
+        "ndmi_moisture_index": -0.1079,
+        "ndvi_surface_cover": 0.1158,
+        "ndbi_ground_disturbance": 0.1079,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.984509,
+          25.060036
+        ]
+      },
+      "properties": {
+        "id": "JHM-146",
+        "asset_id": "Pylon Station #146 (Span 146-147)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.25,
+        "stationing_m": 7250.0,
+        "ndwi_soil_saturation": -0.2571,
+        "ndmi_moisture_index": -0.1179,
+        "ndvi_surface_cover": 0.1462,
+        "ndbi_ground_disturbance": 0.1179,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.984125,
+          25.06032
+        ]
+      },
+      "properties": {
+        "id": "JHM-147",
+        "asset_id": "Pylon Station #147 (Span 147-148)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.3,
+        "stationing_m": 7300.0,
+        "ndwi_soil_saturation": -0.219,
+        "ndmi_moisture_index": -0.141,
+        "ndvi_surface_cover": 0.1034,
+        "ndbi_ground_disturbance": 0.141,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.98374,
+          25.060605
+        ]
+      },
+      "properties": {
+        "id": "JHM-148",
+        "asset_id": "Pylon Station #148 (Span 148-149)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.35,
+        "stationing_m": 7350.0,
+        "ndwi_soil_saturation": -0.2067,
+        "ndmi_moisture_index": -0.1271,
+        "ndvi_surface_cover": 0.0892,
+        "ndbi_ground_disturbance": 0.1271,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.983353,
+          25.060887
+        ]
+      },
+      "properties": {
+        "id": "JHM-149",
+        "asset_id": "Pylon Station #149 (Span 149-150)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.4,
+        "stationing_m": 7400.0,
+        "ndwi_soil_saturation": -0.374,
+        "ndmi_moisture_index": -0.1395,
+        "ndvi_surface_cover": 0.2926,
+        "ndbi_ground_disturbance": 0.1395,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.982925,
+          25.061115
+        ]
+      },
+      "properties": {
+        "id": "JHM-150",
+        "asset_id": "Pylon Station #150 (Span 150-151)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.45,
+        "stationing_m": 7450.0,
+        "ndwi_soil_saturation": -0.4183,
+        "ndmi_moisture_index": -0.1784,
+        "ndvi_surface_cover": 0.3763,
+        "ndbi_ground_disturbance": 0.1784,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.982497,
+          25.061342
+        ]
+      },
+      "properties": {
+        "id": "JHM-151",
+        "asset_id": "Pylon Station #151 (Span 151-152)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.5,
+        "stationing_m": 7500.0,
+        "ndwi_soil_saturation": -0.1989,
+        "ndmi_moisture_index": -0.1242,
+        "ndvi_surface_cover": 0.0823,
+        "ndbi_ground_disturbance": 0.1242,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.982069,
+          25.06157
+        ]
+      },
+      "properties": {
+        "id": "JHM-152",
+        "asset_id": "Pylon Station #152 (Span 152-153)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.55,
+        "stationing_m": 7550.0,
+        "ndwi_soil_saturation": -0.1938,
+        "ndmi_moisture_index": -0.1313,
+        "ndvi_surface_cover": 0.076,
+        "ndbi_ground_disturbance": 0.1313,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.981641,
+          25.061797
+        ]
+      },
+      "properties": {
+        "id": "JHM-153",
+        "asset_id": "Pylon Station #153 (Span 153-154)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.6,
+        "stationing_m": 7600.0,
+        "ndwi_soil_saturation": -0.175,
+        "ndmi_moisture_index": -0.1395,
+        "ndvi_surface_cover": 0.0739,
+        "ndbi_ground_disturbance": 0.1395,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.981213,
+          25.062025
+        ]
+      },
+      "properties": {
+        "id": "JHM-154",
+        "asset_id": "Pylon Station #154 (Span 154-155)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.65,
+        "stationing_m": 7650.0,
+        "ndwi_soil_saturation": -0.1843,
+        "ndmi_moisture_index": -0.1393,
+        "ndvi_surface_cover": 0.0773,
+        "ndbi_ground_disturbance": 0.1393,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.980785,
+          25.062253
+        ]
+      },
+      "properties": {
+        "id": "JHM-155",
+        "asset_id": "Pylon Station #155 (Span 155-156)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.7,
+        "stationing_m": 7700.0,
+        "ndwi_soil_saturation": -0.2221,
+        "ndmi_moisture_index": -0.1288,
+        "ndvi_surface_cover": 0.1118,
+        "ndbi_ground_disturbance": 0.1288,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.980357,
+          25.06248
+        ]
+      },
+      "properties": {
+        "id": "JHM-156",
+        "asset_id": "Pylon Station #156 (Span 156-157)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.75,
+        "stationing_m": 7750.0,
+        "ndwi_soil_saturation": -0.3301,
+        "ndmi_moisture_index": -0.0766,
+        "ndvi_surface_cover": 0.2292,
+        "ndbi_ground_disturbance": 0.0766,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.979931,
+          25.062712
+        ]
+      },
+      "properties": {
+        "id": "JHM-157",
+        "asset_id": "Pylon Station #157 (Span 157-158)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.8,
+        "stationing_m": 7800.0,
+        "ndwi_soil_saturation": -0.2219,
+        "ndmi_moisture_index": -0.0478,
+        "ndvi_surface_cover": 0.1184,
+        "ndbi_ground_disturbance": 0.0478,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.979524,
+          25.062969
+        ]
+      },
+      "properties": {
+        "id": "JHM-158",
+        "asset_id": "Pylon Station #158 (Span 158-159)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.85,
+        "stationing_m": 7850.0,
+        "ndwi_soil_saturation": -0.3065,
+        "ndmi_moisture_index": -0.1171,
+        "ndvi_surface_cover": 0.2066,
+        "ndbi_ground_disturbance": 0.1171,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.979116,
+          25.063226
+        ]
+      },
+      "properties": {
+        "id": "JHM-159",
+        "asset_id": "Pylon Station #159 (Span 159-160)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.9,
+        "stationing_m": 7900.0,
+        "ndwi_soil_saturation": -0.2314,
+        "ndmi_moisture_index": -0.109,
+        "ndvi_surface_cover": 0.1172,
+        "ndbi_ground_disturbance": 0.109,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.978708,
+          25.063483
+        ]
+      },
+      "properties": {
+        "id": "JHM-160",
+        "asset_id": "Pylon Station #160 (Span 160-161)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 7.95,
+        "stationing_m": 7950.0,
+        "ndwi_soil_saturation": -0.276,
+        "ndmi_moisture_index": -0.1256,
+        "ndvi_surface_cover": 0.1673,
+        "ndbi_ground_disturbance": 0.1256,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.978301,
+          25.063739
+        ]
+      },
+      "properties": {
+        "id": "JHM-161",
+        "asset_id": "Pylon Station #161 (Span 161-162)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.0,
+        "stationing_m": 8000.0,
+        "ndwi_soil_saturation": -0.1816,
+        "ndmi_moisture_index": -0.1168,
+        "ndvi_surface_cover": 0.0737,
+        "ndbi_ground_disturbance": 0.1168,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.977893,
+          25.063996
+        ]
+      },
+      "properties": {
+        "id": "JHM-162",
+        "asset_id": "Pylon Station #162 (Span 162-163)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.05,
+        "stationing_m": 8050.0,
+        "ndwi_soil_saturation": -0.1758,
+        "ndmi_moisture_index": -0.1184,
+        "ndvi_surface_cover": 0.0733,
+        "ndbi_ground_disturbance": 0.1184,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.977485,
+          25.064253
+        ]
+      },
+      "properties": {
+        "id": "JHM-163",
+        "asset_id": "Pylon Station #163 (Span 163-164)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.1,
+        "stationing_m": 8100.0,
+        "ndwi_soil_saturation": -0.1649,
+        "ndmi_moisture_index": -0.1192,
+        "ndvi_surface_cover": 0.0595,
+        "ndbi_ground_disturbance": 0.1192,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.977078,
+          25.06451
+        ]
+      },
+      "properties": {
+        "id": "JHM-164",
+        "asset_id": "Pylon Station #164 (Span 164-165)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.15,
+        "stationing_m": 8150.0,
+        "ndwi_soil_saturation": -0.205,
+        "ndmi_moisture_index": -0.1137,
+        "ndvi_surface_cover": 0.0847,
+        "ndbi_ground_disturbance": 0.1137,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.976668,
+          25.064764
+        ]
+      },
+      "properties": {
+        "id": "JHM-165",
+        "asset_id": "Pylon Station #165 (Span 165-166)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.2,
+        "stationing_m": 8200.0,
+        "ndwi_soil_saturation": -0.2124,
+        "ndmi_moisture_index": -0.0964,
+        "ndvi_surface_cover": 0.1069,
+        "ndbi_ground_disturbance": 0.0964,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.976258,
+          25.065017
+        ]
+      },
+      "properties": {
+        "id": "JHM-166",
+        "asset_id": "Pylon Station #166 (Span 166-167)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.25,
+        "stationing_m": 8250.0,
+        "ndwi_soil_saturation": -0.1949,
+        "ndmi_moisture_index": -0.1392,
+        "ndvi_surface_cover": 0.0948,
+        "ndbi_ground_disturbance": 0.1392,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.975847,
+          25.065269
+        ]
+      },
+      "properties": {
+        "id": "JHM-167",
+        "asset_id": "Pylon Station #167 (Span 167-168)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.3,
+        "stationing_m": 8300.0,
+        "ndwi_soil_saturation": -0.2037,
+        "ndmi_moisture_index": -0.1078,
+        "ndvi_surface_cover": 0.1084,
+        "ndbi_ground_disturbance": 0.1078,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.975436,
+          25.065522
+        ]
+      },
+      "properties": {
+        "id": "JHM-168",
+        "asset_id": "Pylon Station #168 (Span 168-169)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.35,
+        "stationing_m": 8350.0,
+        "ndwi_soil_saturation": -0.2073,
+        "ndmi_moisture_index": -0.1588,
+        "ndvi_surface_cover": 0.1281,
+        "ndbi_ground_disturbance": 0.1588,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.975025,
+          25.065775
+        ]
+      },
+      "properties": {
+        "id": "JHM-169",
+        "asset_id": "Pylon Station #169 (Span 169-170)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.4,
+        "stationing_m": 8400.0,
+        "ndwi_soil_saturation": -0.1873,
+        "ndmi_moisture_index": -0.1205,
+        "ndvi_surface_cover": 0.0808,
+        "ndbi_ground_disturbance": 0.1205,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.974614,
+          25.066027
+        ]
+      },
+      "properties": {
+        "id": "JHM-170",
+        "asset_id": "Pylon Station #170 (Span 170-171)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.45,
+        "stationing_m": 8450.0,
+        "ndwi_soil_saturation": -0.1847,
+        "ndmi_moisture_index": -0.1195,
+        "ndvi_surface_cover": 0.0756,
+        "ndbi_ground_disturbance": 0.1195,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.974203,
+          25.06628
+        ]
+      },
+      "properties": {
+        "id": "JHM-171",
+        "asset_id": "Pylon Station #171 (Span 171-172)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.5,
+        "stationing_m": 8500.0,
+        "ndwi_soil_saturation": -0.2437,
+        "ndmi_moisture_index": -0.1422,
+        "ndvi_surface_cover": 0.1228,
+        "ndbi_ground_disturbance": 0.1422,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.97379,
+          25.06653
+        ]
+      },
+      "properties": {
+        "id": "JHM-172",
+        "asset_id": "Pylon Station #172 (Span 172-173)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.55,
+        "stationing_m": 8550.0,
+        "ndwi_soil_saturation": -0.2654,
+        "ndmi_moisture_index": -0.0915,
+        "ndvi_surface_cover": 0.1507,
+        "ndbi_ground_disturbance": 0.0915,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.973378,
+          25.06678
+        ]
+      },
+      "properties": {
+        "id": "JHM-173",
+        "asset_id": "Pylon Station #173 (Span 173-174)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.6,
+        "stationing_m": 8600.0,
+        "ndwi_soil_saturation": -0.2208,
+        "ndmi_moisture_index": -0.1191,
+        "ndvi_surface_cover": 0.1022,
+        "ndbi_ground_disturbance": 0.1191,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.972965,
+          25.06703
+        ]
+      },
+      "properties": {
+        "id": "JHM-174",
+        "asset_id": "Pylon Station #174 (Span 174-175)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.65,
+        "stationing_m": 8650.0,
+        "ndwi_soil_saturation": -0.2483,
+        "ndmi_moisture_index": -0.1205,
+        "ndvi_surface_cover": 0.1245,
+        "ndbi_ground_disturbance": 0.1205,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.972553,
+          25.067281
+        ]
+      },
+      "properties": {
+        "id": "JHM-175",
+        "asset_id": "Pylon Station #175 (Span 175-176)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.7,
+        "stationing_m": 8700.0,
+        "ndwi_soil_saturation": -0.3845,
+        "ndmi_moisture_index": -0.1475,
+        "ndvi_surface_cover": 0.2879,
+        "ndbi_ground_disturbance": 0.1475,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.97214,
+          25.067531
+        ]
+      },
+      "properties": {
+        "id": "JHM-176",
+        "asset_id": "Pylon Station #176 (Span 176-177)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.75,
+        "stationing_m": 8750.0,
+        "ndwi_soil_saturation": -0.3227,
+        "ndmi_moisture_index": -0.0784,
+        "ndvi_surface_cover": 0.2326,
+        "ndbi_ground_disturbance": 0.0784,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.971728,
+          25.067781
+        ]
+      },
+      "properties": {
+        "id": "JHM-177",
+        "asset_id": "Pylon Station #177 (Span 177-178)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.8,
+        "stationing_m": 8800.0,
+        "ndwi_soil_saturation": -0.378,
+        "ndmi_moisture_index": -0.1702,
+        "ndvi_surface_cover": 0.2749,
+        "ndbi_ground_disturbance": 0.1702,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.971315,
+          25.068031
+        ]
+      },
+      "properties": {
+        "id": "JHM-178",
+        "asset_id": "Pylon Station #178 (Span 178-179)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.85,
+        "stationing_m": 8850.0,
+        "ndwi_soil_saturation": -0.2773,
+        "ndmi_moisture_index": -0.1749,
+        "ndvi_surface_cover": 0.1749,
+        "ndbi_ground_disturbance": 0.1749,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.970902,
+          25.068282
+        ]
+      },
+      "properties": {
+        "id": "JHM-179",
+        "asset_id": "Pylon Station #179 (Span 179-180)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.9,
+        "stationing_m": 8900.0,
+        "ndwi_soil_saturation": -0.3788,
+        "ndmi_moisture_index": -0.0975,
+        "ndvi_surface_cover": 0.2941,
+        "ndbi_ground_disturbance": 0.0975,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.97049,
+          25.068532
+        ]
+      },
+      "properties": {
+        "id": "JHM-180",
+        "asset_id": "Pylon Station #180 (Span 180-181)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.95,
+        "stationing_m": 8950.0,
+        "ndwi_soil_saturation": -0.3584,
+        "ndmi_moisture_index": -0.0978,
+        "ndvi_surface_cover": 0.2551,
+        "ndbi_ground_disturbance": 0.0978,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.970142,
+          25.068743
+        ]
+      },
+      "properties": {
+        "id": "JHM-181",
+        "asset_id": "Pylon Station #181 (Span 181-182)",
+        "corridor_sector": "Jhimpir IPP Wind Corridor (Thatta Grid)",
+        "corridor_km": 8.992,
+        "stationing_m": 8992.2,
+        "ndwi_soil_saturation": -0.3582,
+        "ndmi_moisture_index": -0.1635,
+        "ndvi_surface_cover": 0.2684,
+        "ndbi_ground_disturbance": 0.1635,
+        "hazard_classification": "DRY SUBGRADE",
+        "severity": "NOMINAL",
+        "action_directive": "Subgrade stable and consolidated; maintain standard periodic satellite surveillance.",
+        "sensor_metadata": "Sentinel-2 MSI Level-2A BOA Reflectance (QA60+SCL Masked)",
+        "sampling_interval_m": 50,
+        "row_buffer_m": 150,
+        "observation_window": "2026-06-01 to 2026-11-20",
+        "generated_timestamp": "2026-11-22T05:47:53Z"
+      }
+    }
+  ]
+}

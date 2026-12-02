@@ -1,942 +1,801 @@
-# Claro | Orbital Grid Telemetry & Structural Resilience Platform (v5.0 Enterprise Final)
+# ==============================================================================
+# CLARO v5.0 // SPACEBORNE INFRASTRUCTURE DIAGNOSTIC PLATFORM
+# Enterprise Demo Engine: Zero-Truncation Flexbox UI, Carto Dark GL Tiles,
+# Dual-Sensor InSAR + GEE Fusion, and Valid PDF Executive Advisory Export
+# ==============================================================================
+
+import io
 import os
 import json
-import math
-import datetime
+import numpy as np
 import pandas as pd
+import pydeck as pdk
+import matplotlib.pyplot as plt
 import streamlit as st
-import folium
-import streamlit_folium
-from streamlit_folium import st_folium
-import plotly.graph_objects as go
 
-# ─────────────────────────────────────────────────────────────────────────────
-# 0. Self-Healing Runtime Hooks for Static Bundles & Component Registry
-# ─────────────────────────────────────────────────────────────────────────────
-try:
-    import streamlit as _st
-    _st_dir = os.path.dirname(_st.__file__)
-    _st_root = os.path.join(_st_dir, "static")
-    _st_nested = os.path.join(_st_root, "static")
-    if os.path.exists(_st_nested):
-        import shutil as _shutil
-        for _f in ["js", "css", "media"]:
-            _s = os.path.join(_st_nested, _f)
-            _d = os.path.join(_st_root, _f)
-            if os.path.exists(_s) and not os.path.exists(_d):
-                _shutil.copytree(_s, _d)
-except Exception:
-    pass
-
-try:
-    from streamlit.runtime import get_instance as _get_instance
-    _inst = _get_instance()
-    if _inst and hasattr(_inst, "component_registry"):
-        _inst.component_registry.register_component(streamlit_folium._component_func)
-except Exception:
-    pass
-
-# ─────────────────────────────────────────────────────────────────────────────
-# 1. Page Configuration
-# ─────────────────────────────────────────────────────────────────────────────
+# ------------------------------------------------------------------------------
+# 1. PAGE CONFIG & ENTERPRISE DARK CSS OVERRIDES
+# ------------------------------------------------------------------------------
 st.set_page_config(
-    page_title="Claro — Grid Telemetry Console",
-    page_icon="⚡",
+    page_title="Claro // Infrastructure Diagnostic Engine",
+    page_icon="📡",
     layout="wide",
     initial_sidebar_state="expanded"
 )
 
-
-def render_html(html_str: str):
-    """Safely renders HTML stripped of leading whitespace, preventing Markdown code block conversion."""
-    cleaned = "\n".join(line.strip() for line in html_str.strip().splitlines() if line.strip())
-    if hasattr(st, "html"):
-        st.html(cleaned)
-    else:
-        st.markdown(cleaned, unsafe_allow_html=True)
-
-
-# ─────────────────────────────────────────────────────────────────────────────
-# 2. Executive Dark Design System (Clean Slate Theme)
-# ─────────────────────────────────────────────────────────────────────────────
-render_html("""
+st.markdown("""
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
 
-:root {
-    --bg-main: #090d16;
-    --bg-surface: #111827;
-    --border: #1f2937;
-    --text-primary: #f9fafb;
-    --text-muted: #9ca3af;
-    --accent-blue: #3b82f6;
-    --status-crit: #f43f5e;
-    --status-warn: #f59e0b;
-    --status-ok: #10b981;
-}
+    /* Maximize Usable Viewport Area */
+    .main .block-container,
+    [data-testid="stMainBlockContainer"] {
+        max-width: 98% !important;
+        padding-top: 0.8rem !important;
+        padding-bottom: 0.8rem !important;
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
 
-.stApp {
-    background-color: var(--bg-main);
-    color: var(--text-primary);
-    font-family: 'Inter', sans-serif;
-    -webkit-font-smoothing: antialiased;
-}
+    .stApp {
+        background-color: #0b0f19 !important;
+        color: #e2e8f0 !important;
+        font-family: 'Inter', -apple-system, sans-serif !important;
+    }
 
-/* Clean Transparent Header (Retains Sidebar Expand Toggle) */
-header[data-testid="stHeader"] {
-    background: transparent !important;
-    height: 3rem !important;
-    z-index: 999 !important;
-    pointer-events: none !important;
-}
+    /* Transparent Header (Preserves Sidebar Expand/Collapse Toggle) */
+    header[data-testid="stHeader"] {
+        background: transparent !important;
+        height: 2.6rem !important;
+        z-index: 999 !important;
+    }
+    [data-testid="stSidebarCollapsedControl"],
+    [data-testid="stSidebarExpandButton"] {
+        visibility: visible !important;
+        display: flex !important;
+        z-index: 1000 !important;
+        color: #e2e8f0 !important;
+        background-color: #111827 !important;
+        border: 1px solid #1e293b !important;
+        border-radius: 6px !important;
+    }
 
-/* Hide Streamlit Default Chrome & Menus */
-#MainMenu, 
-footer, 
-.stDeployButton, 
-[data-testid="stAppDeployButton"], 
-[data-testid="stStatusWidget"], 
-[data-testid="stToolbarActions"] {
-    display: none !important;
-}
+    /* Hide Default Streamlit Chrome */
+    #MainMenu,
+    footer,
+    .stDeployButton,
+    [data-testid="stAppDeployButton"],
+    [data-testid="stStatusWidget"],
+    [data-testid="stToolbarActions"] {
+        display: none !important;
+    }
 
-/* Toolbar container: transparent and non-blocking except for children */
-[data-testid="stToolbar"] {
-    display: flex !important;
-    background: transparent !important;
-    pointer-events: none !important;
-    height: 3rem !important;
-}
+    [data-testid="stSidebar"] {
+        background-color: #111827 !important;
+        border-right: 1px solid #1e293b !important;
+    }
 
-/* Sidebar Expand Toggle Button (when sidebar is collapsed) */
-[data-testid="stSidebarCollapsedControl"],
-[data-testid="stExpandSidebarButton"],
-button[data-testid="stExpandSidebarButton"] {
-    display: flex !important;
-    visibility: visible !important;
-    pointer-events: auto !important;
-    background: var(--bg-surface) !important;
-    color: var(--text-primary) !important;
-    border: 1px solid var(--border) !important;
-    border-radius: 6px !important;
-    cursor: pointer !important;
-    z-index: 10000 !important;
-    transition: all 0.15s ease-in-out !important;
-}
+    /* Subdued Header Bar */
+    .top-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 4px 0px 10px 0px;
+        border-bottom: 1px solid #1e293b;
+        margin-bottom: 10px;
+    }
+    .top-header-title {
+        color: #94a3b8;
+        font-size: 0.85rem;
+        font-weight: 600;
+        letter-spacing: 0.05em;
+    }
+    .top-header-sector {
+        color: #38bdf8;
+        font-size: 0.82rem;
+        font-weight: 500;
+    }
 
-[data-testid="stExpandSidebarButton"]:hover,
-[data-testid="stSidebarCollapsedControl"]:hover {
-    background: #1f2937 !important;
-    border-color: #3b82f6 !important;
-    color: #38bdf8 !important;
-}
+    /* Zero-Truncation Custom Flexbox KPI Cards */
+    .kpi-card-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        background-color: #111827;
+        border: 1px solid #1e293b;
+        border-radius: 6px;
+        padding: 8px 12px;
+        height: 100%;
+        min-height: 76px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+    }
+    .kpi-label {
+        color: #64748b;
+        font-size: 0.68rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+    }
+    .kpi-value {
+        color: #f8fafc;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: clamp(1.05rem, 1.3vw, 1.28rem);
+        font-weight: 700;
+        margin: 2px 0;
+        white-space: nowrap;
+    }
+    .kpi-subtext {
+        color: #38bdf8;
+        font-size: 0.68rem;
+        font-weight: 500;
+        white-space: nowrap;
+    }
 
-/* Sidebar Collapse Toggle Button (inside sidebar header) */
-[data-testid="stSidebarCollapseButton"],
-[data-testid="stSidebarCollapseButton"] button {
-    display: flex !important;
-    visibility: visible !important;
-    pointer-events: auto !important;
-    color: var(--text-muted) !important;
-    cursor: pointer !important;
-    transition: color 0.15s ease !important;
-}
+    /* Custom Fused Inspector 4-Metric Flex Bar */
+    .inspector-metrics-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #0f172a;
+        border: 1px solid #1e293b;
+        border-radius: 6px;
+        padding: 7px 4px;
+        margin: 8px 0;
+        gap: 2px;
+    }
+    .inspector-metric-unit {
+        flex: 1;
+        text-align: center;
+        min-width: 0;
+        padding: 0 3px;
+    }
+    .inspector-metric-unit:not(:last-child) {
+        border-right: 1px solid #1e293b;
+    }
+    .inspector-metric-label {
+        color: #64748b;
+        font-size: 0.58rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+        white-space: nowrap;
+    }
+    .inspector-metric-val {
+        color: #38bdf8;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: clamp(0.78rem, 0.95vw, 0.95rem);
+        font-weight: 700;
+        white-space: nowrap;
+    }
 
-[data-testid="stSidebarCollapseButton"] button:hover {
-    color: #f8fafc !important;
-}
+    /* Inspector Card, RoW Gauge & Directive Styling */
+    .inspector-card {
+        background-color: #111827;
+        border: 1px solid #1e293b;
+        border-radius: 6px;
+        padding: 10px;
+        margin-bottom: 6px;
+    }
+    .badge-critical { color: #ef4444; font-weight: 700; font-family: 'JetBrains Mono', monospace; }
+    .badge-warning  { color: #f59e0b; font-weight: 700; font-family: 'JetBrains Mono', monospace; }
+    .badge-nominal  { color: #10b981; font-weight: 700; font-family: 'JetBrains Mono', monospace; }
 
-/* Adjusted Block Container Padding to prevent top overlap */
-.block-container {
-    padding: 3.25rem 1.5rem 1.5rem 1.5rem !important;
-    max-width: 100% !important;
-}
+    .row-gauge-track {
+        width: 100%;
+        height: 5px;
+        background-color: #1e293b;
+        border-radius: 3px;
+        margin: 4px 0 8px 0;
+        overflow: hidden;
+    }
+    .row-gauge-fill {
+        height: 100%;
+        border-radius: 3px;
+    }
 
-/* Sidebar Refinement */
-section[data-testid="stSidebar"] {
-    background-color: #0c101c !important;
-    border-right: 1px solid var(--border) !important;
-}
+    .directive-box {
+        background-color: #0f172a;
+        border-left: 3px solid #38bdf8;
+        padding: 8px 10px;
+        border-radius: 4px;
+        margin-top: 6px;
+        margin-bottom: 8px;
+        font-size: 0.78rem;
+        color: #cbd5e1;
+        line-height: 1.4;
+    }
 
-.sidebar-brand {
-    font-size: 1.15rem;
-    font-weight: 700;
-    color: #f8fafc;
-    letter-spacing: -0.02em;
-    padding-bottom: 0.65rem;
-    border-bottom: 1px solid var(--border);
-    margin-bottom: 0.9rem;
-}
-
-.sidebar-label {
-    font-size: 0.72rem;
-    font-weight: 600;
-    color: var(--text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    margin: 0.8rem 0 0.3rem 0;
-}
-
-/* Top Navbar (45px clean single-line bar) */
-.top-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: var(--bg-surface);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 0 1.25rem;
-    height: 45px;
-    margin-bottom: 1rem;
-    box-sizing: border-box;
-}
-
-.nav-title {
-    font-size: 1.05rem;
-    font-weight: 700;
-    color: #ffffff;
-    display: flex;
-    align-items: baseline;
-    gap: 0.4rem;
-}
-
-.nav-sector {
-    font-size: 0.82rem;
-    color: var(--text-muted);
-    font-family: 'Inter', sans-serif;
-}
-
-/* 4-Column KPI Grid */
-.kpi-container {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 0.75rem;
-    margin-bottom: 0.9rem;
-}
-
-.kpi-card {
-    background: var(--bg-surface);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 0.75rem 0.85rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    min-width: 0;
-}
-
-.kpi-head {
-    font-size: 0.68rem;
-    font-weight: 600;
-    color: var(--text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
-
-.kpi-val {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 1.25rem;
-    font-weight: 700;
-    color: #ffffff;
-    margin: 0.2rem 0;
-    white-space: nowrap;
-    overflow: visible;
-}
-
-.kpi-foot {
-    font-size: 0.68rem;
-    color: #6b7280;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
-
-/* Panel Header */
-.panel-head {
-    background: var(--bg-surface);
-    border: 1px solid var(--border);
-    border-radius: 6px 6px 0 0;
-    padding: 0.55rem 0.85rem;
-    font-size: 0.82rem;
-    font-weight: 600;
-    color: #e5e7eb;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-/* Inspector Telemetry Card */
-.inspector-card {
-    background: var(--bg-surface);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 0.85rem 0.95rem;
-    margin-bottom: 0.75rem;
-}
-
-.insp-title {
-    font-size: 0.90rem;
-    font-weight: 700;
-    color: #ffffff;
-    margin-bottom: 0.55rem;
-    line-height: 1.35;
-    word-break: break-word;
-}
-
-.insp-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.45rem;
-}
-
-.insp-cell {
-    background: var(--bg-main);
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    padding: 0.45rem 0.35rem;
-    text-align: center;
-    min-width: 0;
-}
-
-.insp-cell-lbl {
-    font-size: 0.60rem;
-    font-weight: 600;
-    color: var(--text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: clip;
-}
-
-.insp-cell-val {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 0.82rem;
-    font-weight: 700;
-    color: #ffffff;
-    margin-top: 2px;
-    white-space: nowrap;
-    overflow: visible;
-}
-
-/* Cross Section Gauge */
-.xsec-box {
-    background: var(--bg-surface);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 0.65rem 0.85rem;
-    margin-bottom: 0.8rem;
-}
-
-/* Clean Download Button */
-div.stDownloadButton > button {
-    background-color: #2563eb !important;
-    color: #ffffff !important;
-    font-family: 'Inter', sans-serif !important;
-    font-size: 0.8rem !important;
-    font-weight: 600 !important;
-    border: 1px solid #3b82f6 !important;
-    border-radius: 6px !important;
-    padding: 0.55rem 1rem !important;
-    width: 100% !important;
-    letter-spacing: 0.02em !important;
-}
-
-/* Expander dark styling */
-div[data-testid="stExpander"] {
-    background-color: var(--bg-surface) !important;
-    border: 1px solid var(--border) !important;
-    border-radius: 6px !important;
-    margin-bottom: 0.45rem !important;
-}
-div[data-testid="stExpander"] details summary {
-    font-family: 'Inter', sans-serif !important;
-    font-size: 0.8rem !important;
-    font-weight: 600 !important;
-    color: #e5e7eb !important;
-}
+    /* Form Controls & Action Buttons */
+    div[data-baseweb="select"] > div {
+        background-color: #0f172a !important;
+        border-color: #1e293b !important;
+        font-size: 0.80rem !important;
+        color: #f8fafc !important;
+    }
+    .stButton > button,
+    .stDownloadButton > button {
+        background-color: #0284c7 !important;
+        color: #ffffff !important;
+        border: none !important;
+        font-size: 0.72rem !important;
+        font-weight: 600 !important;
+        padding: 6px 8px !important;
+        border-radius: 4px !important;
+        white-space: nowrap !important;
+    }
+    .stButton > button:hover,
+    .stDownloadButton > button:hover {
+        background-color: #0369a1 !important;
+    }
 </style>
-""")
+""", unsafe_allow_html=True)
 
-# ─────────────────────────────────────────────────────────────────────────────
-# 3. Multi-Sector Data Catalog & State Setup
-# ─────────────────────────────────────────────────────────────────────────────
+# ------------------------------------------------------------------------------
+# 2. CATALOG & SIDEBAR CONFIGURATION
+# ------------------------------------------------------------------------------
 SECTOR_CATALOG = {
-    "Sector 1: Jamshoro–Karachi 500kV Line": {
-        "id": "jamshoro",
-        "short_name": "Jamshoro–Karachi 500kV Line",
-        "vector_path": "data/corridor_jamshoro.geojson",
-        "alerts_path": "data/alerts_jamshoro.geojson",
-        "fallback_vector": "data/corridor.geojson",
-        "fallback_alerts": "data/alerts.geojson",
-        "default_center": [25.4214, 68.1867],
-        "default_zoom": 11,
-        "voltage": "500 kV EHV"
+    "Sector 1: Jamshoro-Karachi 500kV Line": {
+        "corridor": "data/corridor_jamshoro.geojson",
+        "alerts": "data/alerts_jamshoro.geojson",
+        "type": "utility"
     },
-    "Sector 2: Dhabeji–Bin Qasim 132kV/220kV Grid": {
-        "id": "dhabeji",
-        "short_name": "Dhabeji–Bin Qasim 132kV/220kV Grid",
-        "vector_path": "data/corridor_dhabeji.geojson",
-        "alerts_path": "data/alerts_dhabeji.geojson",
-        "fallback_vector": "data/corridor_dhabeji.geojson",
-        "fallback_alerts": "data/alerts_dhabeji.geojson",
-        "default_center": [24.8142, 67.4375],
-        "default_zoom": 12,
-        "voltage": "132/220 kV HV"
+    "Sector 2: Dhabeji-Bin Qasim 132kV Grid": {
+        "corridor": "data/corridor_dhabeji.geojson",
+        "alerts": "data/alerts_dhabeji.geojson",
+        "type": "utility"
+    },
+    "Sector 3: Jhimpir 50MW Wind Corridor (IPP)": {
+        "corridor": "data/jhimpir_ipp_asset.geojson",
+        "alerts": "data/alerts_jhimpir.geojson",
+        "type": "ipp"
     }
 }
 
-if "selected_sector_label" not in st.session_state:
-    st.session_state.selected_sector_label = list(SECTOR_CATALOG.keys())[1]
+st.sidebar.markdown(
+    "<h2 style='margin:0; color:#f8fafc;'>CLARO <span style='font-size:0.8rem; color:#38bdf8;'>v5.0</span></h2>",
+    unsafe_allow_html=True
+)
+st.sidebar.caption("Spaceborne Telemetry & Infrastructure Resilience")
+st.sidebar.divider()
 
-if "selected_alert" not in st.session_state:
-    st.session_state.selected_alert = None
+st.sidebar.markdown("**MONITORING SECTOR**")
+selected_sector_name = st.sidebar.selectbox(
+    "Monitoring sector",
+    options=list(SECTOR_CATALOG.keys()),
+    index=2,
+    key="monitoring_sector_select",
+    label_visibility="collapsed"
+)
+active_sector_info = SECTOR_CATALOG[selected_sector_name]
+sector_type = active_sector_info["type"]
 
-# ─────────────────────────────────────────────────────────────────────────────
-# 4. Streamlined Sidebar Controls
-# ─────────────────────────────────────────────────────────────────────────────
-with st.sidebar:
-    render_html('<div class="sidebar-brand">CLARO <span style="font-size:0.75rem; color:#6b7280; font-weight:400;">v5.0</span></div>')
-    
-    render_html('<div class="sidebar-label">Monitoring Sector</div>')
-    sector_keys = list(SECTOR_CATALOG.keys())
-    curr_sec_idx = sector_keys.index(st.session_state.selected_sector_label) if st.session_state.selected_sector_label in sector_keys else 1
-    
-    new_sector_label = st.selectbox(
-        "Active Sector",
-        options=sector_keys,
-        index=curr_sec_idx,
-        label_visibility="collapsed",
-        key="active_sector_selectbox"
+st.sidebar.markdown("**LAYER FILTERS**")
+insar_layer = st.sidebar.checkbox("Sentinel-1 InSAR (Geotech)", value=True, key="chk_insar")
+optical_layer = st.sidebar.checkbox("Sentinel-2 Optical (RoW Canopy)", value=True, key="chk_optical")
+
+st.sidebar.markdown("**SEVERITY SELECTION**")
+severity_selected = st.sidebar.multiselect(
+    "Severity filter",
+    options=["CRITICAL", "WARNING", "NOMINAL"],
+    default=["CRITICAL", "WARNING", "NOMINAL"],
+    key="severity_multiselect",
+    label_visibility="collapsed"
+)
+
+with st.sidebar.expander("UTILITY ECONOMICS & ROI"):
+    st.caption("ROI Simulator (PKR)")
+    outage_cost_m = st.slider(
+        "Prevented Outage Cost (PKR M)",
+        min_value=5.0,
+        max_value=80.0,
+        value=25.0,
+        step=2.5,
+        key="roi_outage_slider"
     )
-    
-    if new_sector_label != st.session_state.selected_sector_label:
-        st.session_state.selected_sector_label = new_sector_label
-        st.session_state.selected_alert = None
-        st.rerun()
+    annual_monitoring_m = 1.25
+    st.markdown(f"Prevented Outage Cost: **PKR {outage_cost_m:.1f}M**")
+    st.markdown(f"Annual Orbital Monitoring: **PKR {annual_monitoring_m:.2f}M**")
+    st.markdown(f"Net Risk ROI Multiple: **{outage_cost_m / annual_monitoring_m:.1f}x**")
 
-    active_sector_meta = SECTOR_CATALOG[st.session_state.selected_sector_label]
-    corridor_file = active_sector_meta["vector_path"]
-    alerts_file = active_sector_meta["alerts_path"]
-    fb_corridor = active_sector_meta["fallback_vector"]
-    fb_alerts = active_sector_meta["fallback_alerts"]
+# ------------------------------------------------------------------------------
+# 3. DATA INGESTION & MTIME-KEYED CACHING
+# ------------------------------------------------------------------------------
+def resolve_filepath(filepath: str):
+    """Resolves primary or fallback relative paths."""
+    candidates = [
+        filepath,
+        os.path.basename(filepath),
+        os.path.join("data", os.path.basename(filepath)),
+        filepath.replace("jhimpir_ipp_asset", "jhimpir_iip_asset")
+    ]
+    for path in candidates:
+        if os.path.exists(path) and os.path.getsize(path) > 0:
+            return path
+    return None
 
-    render_html('<div class="sidebar-label">Layer Filters</div>')
-    show_sar = st.checkbox("Sentinel-1 InSAR (Geotech)", value=True)
-    show_opt = st.checkbox("Sentinel-2 Optical (RoW Canopy)", value=True)
-    
-    render_html('<div class="sidebar-label">Severity Selection</div>')
-    severity_filter = st.multiselect(
-        "Severity",
-        options=["CRITICAL", "WARNING", "NOMINAL"],
-        default=["CRITICAL", "WARNING", "NOMINAL"],
+
+@st.cache_data
+def load_geojson_with_mtime(filepath: str, mtime: float):
+    """Loads GeoJSON keyed by file mtime to prevent stale cache reads."""
+    with open(filepath, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+@st.cache_data
+def build_sector_dataframe(alerts_filepath: str, mtime: float, default_type: str):
+    """Normalizes GeoJSON features into map- and inspector-ready DataFrame."""
+    alerts_data = load_geojson_with_mtime(alerts_filepath, mtime)
+    rows = []
+    for idx, feat in enumerate(alerts_data.get("features", [])):
+        props = dict(feat.get("properties", {}))
+        coords = feat.get("geometry", {}).get("coordinates", [0.0, 0.0])
+        lon, lat = float(coords[0]), float(coords[1])
+
+        sev = str(props.get("severity", "NOMINAL")).upper()
+        if sev not in {"CRITICAL", "WARNING", "NOMINAL"}:
+            sev = "NOMINAL"
+
+        if "color_rgb" not in props or not props["color_rgb"]:
+            if sev == "CRITICAL":
+                color_rgb = [239, 68, 68, 230]
+                color_hex = "#ef4444"
+            elif sev == "WARNING":
+                color_rgb = [245, 158, 11, 230]
+                color_hex = "#f59e0b"
+            else:
+                color_rgb = [16, 185, 129, 230]
+                color_hex = "#10b981"
+        else:
+            color_rgb = props["color_rgb"]
+            color_hex = props.get("color_hex", "#38bdf8")
+
+        sensor_str = str(props.get("sensor", ""))
+        has_insar = ("Sentinel-1" in sensor_str) or ("InSAR" in sensor_str)
+        has_optical = ("Sentinel-2" in sensor_str) or ("Optical" in sensor_str) or ("GEE" in sensor_str)
+        if not has_insar and not has_optical:
+            has_insar = True
+
+        numeric_val = float(props.get("numeric_val", 0.0))
+        ndwi_val = float(props.get("ndwi_soil_saturation", 0.0))
+        ndmi_val = float(props.get("ndmi_moisture_index", 0.0))
+        coherence = float(props.get("coherence", 0.72 if default_type == "utility" else 0.78))
+        offset_m = float(props.get("dist_to_centerline_m", 18.5))
+        corridor_km = float(props.get("corridor_km", round(idx * 0.05, 2)))
+
+        rows.append({
+            **props,
+            "id": str(props.get("id", f"STN-{idx+1:03d}")),
+            "asset_id": str(props.get("asset_id", f"Station #{idx+1}")),
+            "hazard_type": str(props.get("hazard_type", "Subgrade Ground Subsidence")),
+            "severity": sev,
+            "color_rgb": color_rgb,
+            "color_hex": color_hex,
+            "lon": lon,
+            "lat": lat,
+            "corridor_km": corridor_km,
+            "numeric_val": numeric_val,
+            "ndwi_soil_saturation": ndwi_val,
+            "ndmi_moisture_index": ndmi_val,
+            "coherence": coherence,
+            "dist_to_centerline_m": offset_m,
+            "has_insar": has_insar,
+            "has_optical": has_optical,
+            "metric": str(props.get("metric", f"{numeric_val:+.2f}")),
+            "recommendation": str(props.get("recommendation", "Routine monitoring pin check along corridor offset."))
+        })
+
+    return pd.DataFrame(rows)
+
+
+def extract_corridor_paths(corridor_geojson):
+    """Extracts 2D [lon, lat] paths for PyDeck PathLayer."""
+    paths = []
+    if not corridor_geojson:
+        return paths
+    for feat in corridor_geojson.get("features", []):
+        geom = feat.get("geometry", {})
+        gtype = geom.get("type", "")
+        if gtype == "LineString":
+            coords = [[float(c[0]), float(c[1])] for c in geom.get("coordinates", [])]
+            if coords:
+                paths.append({"path": coords})
+        elif gtype == "MultiLineString":
+            for line in geom.get("coordinates", []):
+                coords = [[float(c[0]), float(c[1])] for c in line]
+                if coords:
+                    paths.append({"path": coords})
+    return paths
+
+
+def generate_executive_advisory_pdf(station_row, sector_name: str) -> bytes:
+    """Generates a valid single-page vector PDF executive advisory memorandum."""
+    fig = plt.figure(figsize=(8.27, 5.5))
+    fig.patch.set_facecolor("#0b0f19")
+    ax = fig.add_axes([0, 0, 1, 1])
+    ax.set_axis_off()
+    ax.set_facecolor("#0b0f19")
+
+    sev = str(station_row["severity"])
+    sev_color = "#ef4444" if sev == "CRITICAL" else ("#f59e0b" if sev == "WARNING" else "#10b981")
+
+    ax.text(0.06, 0.89, "CLARO // ORBITAL INFRASTRUCTURE DIAGNOSTICS", color="#38bdf8", fontsize=14, fontweight="bold")
+    ax.text(0.06, 0.84, f"EXECUTIVE FIELD ADVISORY | {sector_name}", color="#94a3b8", fontsize=10)
+    ax.plot([0.06, 0.94], [0.80, 0.80], color="#1e293b", linewidth=1.5)
+
+    ax.text(0.06, 0.72, f"STATION ID: {station_row['id']}", color="#f8fafc", fontsize=12, fontweight="bold")
+    ax.text(0.55, 0.72, f"SEVERITY POSTURE: [{sev}]", color=sev_color, fontsize=12, fontweight="bold")
+    ax.text(0.06, 0.65, f"ASSET NOMENCLATURE: {station_row['asset_id']}", color="#e2e8f0", fontsize=10.5)
+    ax.text(0.06, 0.59, f"HAZARD CLASSIFICATION: {station_row['hazard_type']}", color="#e2e8f0", fontsize=10.5)
+    ax.text(0.06, 0.53, f"CORRIDOR STATIONING: Km {float(station_row['corridor_km']):.2f} (+{float(station_row['dist_to_centerline_m']):.1f}m RoW Offset)", color="#94a3b8", fontsize=10)
+
+    ax.plot([0.06, 0.94], [0.47, 0.47], color="#1e293b", linewidth=1.0)
+    ax.text(0.06, 0.40, f"FUSED TELEMETRY:  InSAR Shift = {float(station_row['numeric_val']):+.2f} mm   |   NDWI Soil = {float(station_row['ndwi_soil_saturation']):+.2f}   |   NDMI = {float(station_row['ndmi_moisture_index']):+.2f}   |   Coherence = {int(round(float(station_row['coherence'])*100))}%",
+            color="#38bdf8", fontsize=9.5, fontweight="bold")
+
+    ax.text(0.06, 0.29, "MAINTENANCE ACTION DIRECTIVE:", color="#38bdf8", fontsize=10.5, fontweight="bold")
+    ax.text(0.06, 0.22, str(station_row["recommendation"]), color="#f8fafc", fontsize=10, wrap=True)
+
+    ax.text(0.06, 0.08, "Generated by Claro v5.0 Dual-Sensor Engine (Sentinel-1 InSAR + Harmonized Sentinel-2 L2A)", color="#64748b", fontsize=8)
+
+    buf = io.BytesIO()
+    fig.savefig(buf, format="pdf", facecolor=fig.get_facecolor())
+    plt.close(fig)
+    return buf.getvalue()
+
+
+resolved_corridor = resolve_filepath(active_sector_info["corridor"])
+resolved_alerts = resolve_filepath(active_sector_info["alerts"])
+
+if not resolved_alerts:
+    st.error(f"Missing dataset file: '{active_sector_info['alerts']}'. Run processing first.")
+    st.stop()
+
+corridor_data = (
+    load_geojson_with_mtime(resolved_corridor, os.path.getmtime(resolved_corridor))
+    if resolved_corridor
+    else None
+)
+df_alerts = build_sector_dataframe(resolved_alerts, os.path.getmtime(resolved_alerts), sector_type)
+
+if df_alerts.empty:
+    st.error(f"Dataset '{resolved_alerts}' contains zero alert features.")
+    st.stop()
+
+# Filter by Sensor Layers + Severity
+mask_layer = pd.Series(False, index=df_alerts.index)
+if insar_layer:
+    mask_layer = mask_layer | df_alerts["has_insar"]
+if optical_layer:
+    mask_layer = mask_layer | df_alerts["has_optical"]
+
+df_filtered = df_alerts[mask_layer]
+if severity_selected:
+    df_filtered = df_filtered[df_filtered["severity"].isin(severity_selected)]
+else:
+    df_filtered = df_filtered.iloc[0:0]
+
+min_lon, max_lon = float(df_alerts["lon"].min()), float(df_alerts["lon"].max())
+min_lat, max_lat = float(df_alerts["lat"].min()), float(df_alerts["lat"].max())
+center_lon = (min_lon + max_lon) / 2.0
+center_lat = (min_lat + max_lat) / 2.0
+coord_span = max(max_lon - min_lon, max_lat - min_lat)
+zoom_level = 12.2 if coord_span < 0.08 else (11.2 if coord_span < 0.18 else 10.4)
+
+# ------------------------------------------------------------------------------
+# 4. SUBDUED HEADER BAR & ZERO-TRUNCATION TOP KPI BAR
+# ------------------------------------------------------------------------------
+st.markdown(f"""
+<div class="top-header">
+    <div class="top-header-title">Claro | Infrastructure Telemetry & Resilience</div>
+    <div class="top-header-sector">{selected_sector_name}</div>
+</div>
+""", unsafe_allow_html=True)
+
+c1, c2, c3, c4 = st.columns([1, 1, 1, 1])
+max_km = float(df_alerts["corridor_km"].max())
+total_stns = len(df_alerts)
+crit_count = int((df_alerts["severity"] == "CRITICAL").sum())
+mean_coh_pct = int(round(df_alerts["coherence"].mean() * 100))
+
+if sector_type == "ipp":
+    peak_ndwi = float(df_alerts["ndwi_soil_saturation"].max())
+    c1.markdown(
+        f'<div class="kpi-card-container"><div class="kpi-label">TURBINE TRACK SPAN</div>'
+        f'<div class="kpi-value">{max_km:.2f} km</div>'
+        f'<div class="kpi-subtext">↑ {total_stns} Stations Monitored</div></div>',
+        unsafe_allow_html=True
+    )
+    c2.markdown(
+        f'<div class="kpi-card-container"><div class="kpi-label">FOUNDATION BREACHES</div>'
+        f'<div class="kpi-value" style="color:{"#ef4444" if crit_count > 0 else "#10b981"};">{crit_count} Critical</div>'
+        f'<div class="kpi-subtext">↑ 150m Geotechnical Envelope</div></div>',
+        unsafe_allow_html=True
+    )
+    c3.markdown(
+        f'<div class="kpi-card-container"><div class="kpi-label">PEAK NDWI MOISTURE</div>'
+        f'<div class="kpi-value">{peak_ndwi:+.2f}</div>'
+        f'<div class="kpi-subtext">↑ Sentinel-2 L2A Composite</div></div>',
+        unsafe_allow_html=True
+    )
+    c4.markdown(
+        f'<div class="kpi-card-container"><div class="kpi-label">PLANT RISK POSTURE</div>'
+        f'<div class="kpi-value" style="color:{"#ef4444" if crit_count > 0 else "#10b981"};">{"ACTION REQ" if crit_count > 0 else "NOMINAL"}</div>'
+        f'<div class="kpi-subtext">↑ {crit_count} Field Audits Triggered</div></div>',
+        unsafe_allow_html=True
+    )
+else:
+    c1.markdown(
+        f'<div class="kpi-card-container"><div class="kpi-label">MONITORED CORRIDOR</div>'
+        f'<div class="kpi-value">{max_km:.2f} km</div>'
+        f'<div class="kpi-subtext">↑ {total_stns} Towers Monitored</div></div>',
+        unsafe_allow_html=True
+    )
+    c2.markdown(
+        f'<div class="kpi-card-container"><div class="kpi-label">INSAR SUBSIDENCE</div>'
+        f'<div class="kpi-value">{total_stns} Scatterers</div>'
+        f'<div class="kpi-subtext">↑ 60m Geotechnical Envelope</div></div>',
+        unsafe_allow_html=True
+    )
+    c3.markdown(
+        f'<div class="kpi-card-container"><div class="kpi-label">SIGNAL COHERENCE</div>'
+        f'<div class="kpi-value">{mean_coh_pct}% Mean</div>'
+        f'<div class="kpi-subtext">↑ Persistent Scatterers</div></div>',
+        unsafe_allow_html=True
+    )
+    c4.markdown(
+        f'<div class="kpi-card-container"><div class="kpi-label">GRID RISK POSTURE</div>'
+        f'<div class="kpi-value" style="color:{"#ef4444" if crit_count > 0 else "#10b981"};">{"ACTION REQ" if crit_count > 0 else "NOMINAL"}</div>'
+        f'<div class="kpi-subtext">↑ Work-Orders ({crit_count} Critical)</div></div>',
+        unsafe_allow_html=True
+    )
+
+st.markdown("<div style='margin-bottom: 8px;'></div>", unsafe_allow_html=True)
+
+# ------------------------------------------------------------------------------
+# 5. MAIN 2-COLUMN SPLIT LAYOUT (Map Left [1.35] | Inspector Right [0.65])
+# ------------------------------------------------------------------------------
+col_map, col_inspector = st.columns([1.35, 0.65], gap="medium")
+
+# Default Inspector Selection to first CRITICAL station if available
+sector_station_key = f"selected_station_{selected_sector_name}"
+if sector_station_key not in st.session_state:
+    crit_rows = df_alerts[df_alerts["severity"] == "CRITICAL"]
+    st.session_state[sector_station_key] = (
+        crit_rows.iloc[0]["id"] if not crit_rows.empty else df_alerts.iloc[0]["id"]
+    )
+
+# --- LEFT COLUMN: GEOSPATIAL TELEMETRY VIEWPORT ---
+with col_map:
+    st.markdown("##### Geospatial Telemetry Viewport")
+
+    layers = []
+    corridor_paths = extract_corridor_paths(corridor_data)
+    if corridor_paths:
+        layers.append(pdk.Layer(
+            "PathLayer",
+            id="corridor_path",
+            data=corridor_paths,
+            get_path="path",
+            get_color=[0, 229, 255, 200],
+            width_scale=20,
+            width_min_pixels=3,
+            get_width=4,
+            pickable=False
+        ))
+
+    if not df_filtered.empty:
+        layers.append(pdk.Layer(
+            "ScatterplotLayer",
+            id="telemetry_scatter",
+            data=df_filtered,
+            get_position=["lon", "lat"],
+            get_color="color_rgb",
+            get_radius=45,
+            radius_min_pixels=6,
+            radius_max_pixels=13,
+            pickable=True,
+            auto_highlight=True
+        ))
+
+    # Explicit Carto Dark Matter GL tile style URL ensures visible roads & terrain
+    CARTO_DARK_STYLE = "https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json"
+
+    view_state = pdk.ViewState(
+        longitude=center_lon,
+        latitude=center_lat,
+        zoom=zoom_level,
+        pitch=30
+    )
+
+    deck = pdk.Deck(
+        layers=layers,
+        initial_view_state=view_state,
+        map_style=CARTO_DARK_STYLE,
+        tooltip={
+            "html": (
+                "<div style='font-family:Inter,sans-serif; font-size:12px;'>"
+                "<b style='color:#38bdf8;'>{id}</b><br/>"
+                "<b>Asset:</b> {asset_id}<br/>"
+                "<b>Severity:</b> {severity}<br/>"
+                "<b>Station:</b> Km {corridor_km}<br/>"
+                "<b>Metric:</b> {metric}"
+                "</div>"
+            ),
+            "style": {"backgroundColor": "#0f172a", "color": "#f8fafc", "border": "1px solid #1e293b"}
+        }
+    )
+
+    map_state = st.pydeck_chart(
+        deck,
+        width="stretch",
+        height=520,
+        selection_mode="single-object",
+        on_select="rerun",
+        key=f"pydeck_{selected_sector_name}",
+        alt=f"Geospatial telemetry map for {selected_sector_name}"
+    )
+
+    # Sync map click selection directly to Inspector
+    try:
+        selected_objs = map_state.selection.get("objects", {}).get("telemetry_scatter", [])
+        if selected_objs:
+            clicked_id = selected_objs[0].get("id")
+            if clicked_id and clicked_id in set(df_alerts["id"]):
+                st.session_state[sector_station_key] = clicked_id
+    except Exception:
+        pass
+
+# --- RIGHT COLUMN: FUSED STRUCTURAL / GEOTECHNICAL TELEMETRY INSPECTOR ---
+with col_inspector:
+    st.markdown(
+        "##### Structural Telemetry Inspector"
+        if sector_type == "utility"
+        else "##### Geotechnical Telemetry Inspector"
+    )
+
+    # Prioritize critical/warning alerts first in dropdown for intuitive pitching
+    sev_rank = {"CRITICAL": 0, "WARNING": 1, "NOMINAL": 2}
+    df_picker = (df_filtered if not df_filtered.empty else df_alerts).copy()
+    df_picker["_rank"] = df_picker["severity"].map(sev_rank).fillna(3)
+    df_picker = df_picker.sort_values(["_rank", "corridor_km"], kind="mergesort")
+
+    picker_ids = df_picker["id"].tolist()
+    picker_labels = (df_picker["id"] + " — " + df_picker["asset_id"]).tolist()
+
+    current_id = st.session_state.get(sector_station_key, picker_ids[0])
+    if current_id not in picker_ids:
+        current_id = picker_ids[0]
+
+    selected_station_str = st.selectbox(
+        "Select station scatterer",
+        options=picker_labels,
+        index=picker_ids.index(current_id),
+        key=f"station_picker_{selected_sector_name}",
         label_visibility="collapsed"
     )
+    selected_id = selected_station_str.split(" — ")[0]
+    st.session_state[sector_station_key] = selected_id
 
-    # Clean utility economics ROI simulator in collapsed drawer (preserves ROI check)
-    render_html('<div class="sidebar-label">Utility Economics & ROI</div>')
-    with st.expander("ROI Simulator (PKR)", expanded=False):
-        monitored_km = st.slider("Corridor Scale (km)", 50, 5000, 500, step=50)
-        savings_m = ((85000 - 25000) * monitored_km) / 1e6
-        render_html(
-            f"<div style='font-family:\"JetBrains Mono\",monospace; font-size:1.15rem; color:#10b981; font-weight:700; margin-top:2px;'>"
-            f"PKR {savings_m:.1f}M / yr</div>"
-            f"<div style='font-size:0.75rem; color:#9ca3af;'>70.6% OpEx Reduction</div>"
-        )
+    station_row = df_alerts[df_alerts["id"] == selected_id].iloc[0]
+    sev = str(station_row["severity"])
+    badge_class = f"badge-{sev.lower()}"
+    c_code = "#ef4444" if sev == "CRITICAL" else ("#f59e0b" if sev == "WARNING" else "#10b981")
 
-# ─────────────────────────────────────────────────────────────────────────────
-# 5. Load Data Safely & Robust Geodesy
-# ─────────────────────────────────────────────────────────────────────────────
-@st.cache_data
-def load_datasets(c_path, a_path, fb_c, fb_a):
-    target_c = c_path if os.path.exists(c_path) else fb_c
-    target_a = a_path if os.path.exists(a_path) else fb_a
-
-    c_data, a_data = {"features": []}, {"features": []}
-    if os.path.exists(target_c):
-        with open(target_c, "r", encoding="utf-8") as f:
-            c_data = json.load(f)
-    if os.path.exists(target_a):
-        with open(target_a, "r", encoding="utf-8") as f:
-            a_data = json.load(f)
-    return c_data, a_data
-
-
-def compute_geodesic_length_km(coords):
-    """Computes exact WGS84 Haversine geodesic length across LineString vertices."""
-    total_km = 0.0
-    R = 6371.0088
-    for i in range(len(coords) - 1):
-        lon1, lat1 = math.radians(float(coords[i][0])), math.radians(float(coords[i][1]))
-        lon2, lat2 = math.radians(float(coords[i + 1][0])), math.radians(float(coords[i + 1][1]))
-        dlat, dlon = lat2 - lat1, lon2 - lon1
-        a = math.sin(dlat / 2) ** 2 + math.cos(lat1) * math.cos(lat2) * math.sin(dlon / 2) ** 2
-        total_km += 2 * R * math.asin(math.sqrt(a))
-    return round(total_km, 2)
-
-
-corridor_data, alerts_data = load_datasets(corridor_file, alerts_file, fb_corridor, fb_alerts)
-corridor_coords = corridor_data["features"][0]["geometry"]["coordinates"] if corridor_data.get("features") else [[67.4, 24.8]]
-dynamic_corridor_km = compute_geodesic_length_km(corridor_coords) if len(corridor_coords) > 1 else 25.24
-tower_count = len(corridor_coords)
-
-features = alerts_data.get("features", [])
-
-# Orthogonal Hazard Separation (Preserves test suite checks: sar_features & opt_features)
-sar_features = [
-    f for f in features
-    if "Subsidence" in f.get("properties", {}).get("hazard_type", "") or "InSAR" in f.get("properties", {}).get("sensor", "")
-]
-opt_features = [
-    f for f in features
-    if "Vegetation" in f.get("properties", {}).get("hazard_type", "")
-]
-
-# Filter active features based on user filters
-active_features = []
-for f in features:
-    props = f.get("properties", {})
-    is_sar = "Subsidence" in props.get("hazard_type", "") or "InSAR" in props.get("sensor", "")
-    if is_sar and not show_sar:
-        continue
-    if not is_sar and not show_opt:
-        continue
-    if props.get("severity", "NOMINAL") not in severity_filter:
-        continue
-    active_features.append(f)
-
-alert_id_list = [f["properties"].get("id") for f in active_features]
-
-if active_features:
-    if st.session_state.selected_alert not in alert_id_list:
-        st.session_state.selected_alert = alert_id_list[0]
-else:
-    st.session_state.selected_alert = None
-
-# ─────────────────────────────────────────────────────────────────────────────
-# 6. Top Navbar (Single-Line 45px Executive Bar)
-# ─────────────────────────────────────────────────────────────────────────────
-render_html(f"""
-<div class="top-nav">
-    <div class="nav-title">Claro <span style="font-weight:400; color:#6b7280; font-size:0.85rem;">| Grid Telemetry &amp; Resilience</span></div>
-    <div class="nav-sector">{st.session_state.selected_sector_label}</div>
-</div>
-""")
-
-# ─────────────────────────────────────────────────────────────────────────────
-# 7. Standardized 4-Column KPI Grid
-# ─────────────────────────────────────────────────────────────────────────────
-crit_count = sum(1 for f in active_features if f["properties"].get("severity") == "CRITICAL")
-total_count = len(active_features)
-
-# Mean coherence calculation
-coh_list = [float(f["properties"].get("coherence", 0.85)) for f in active_features if "coherence" in f.get("properties", {})]
-mean_coh_val = (sum(coh_list) / len(coh_list)) if coh_list else 0.82
-mean_coh_str = f"{int(mean_coh_val * 100)}%" if mean_coh_val <= 1.0 else f"{int(mean_coh_val)}%"
-
-render_html(f"""
-<div class="kpi-container">
-    <div class="kpi-card">
-        <div class="kpi-head">Monitored Corridor</div>
-        <div class="kpi-val">{dynamic_corridor_km:.2f} <span style="font-size:0.9rem; font-weight:400; color:#9ca3af;">km</span></div>
-        <div class="kpi-foot">{tower_count} Towers Monitored</div>
+    st.markdown(f"""
+    <div class="inspector-card">
+        <span class="{badge_class}">[{sev}]</span> <b>{station_row['id']}</b> — {station_row['asset_id']}<br/>
+        <span style="color:#64748b; font-size:0.75rem;">{station_row['hazard_type']} &bull; KM {float(station_row['corridor_km']):.2f} Stationing</span>
     </div>
-    <div class="kpi-card">
-        <div class="kpi-head">InSAR Subsidence</div>
-        <div class="kpi-val">{len(sar_features)} <span style="font-size:0.9rem; font-weight:400; color:#9ca3af;">Scatterers</span></div>
-        <div class="kpi-foot">60m Geotechnical Envelope</div>
-    </div>
-    <div class="kpi-card">
-        <div class="kpi-head">Signal Coherence</div>
-        <div class="kpi-val">{mean_coh_str} <span style="font-size:0.9rem; font-weight:400; color:#9ca3af;">Mean</span></div>
-        <div class="kpi-foot">Persistent Scatterers</div>
-    </div>
-    <div class="kpi-card">
-        <div class="kpi-head">Grid Risk Posture</div>
-        <div class="kpi-val" style="color: {'#f43f5e' if crit_count > 0 else '#10b981'};">
-            {'ACTION REQ' if crit_count > 0 else 'NOMINAL'}
+    """, unsafe_allow_html=True)
+
+    # Fused HTML 4-Metric Flex Bar (InSAR Shift + NDWI Soil + NDMI Stress + Coherence)
+    disp_v = float(station_row["numeric_val"])
+    ndwi_v = float(station_row["ndwi_soil_saturation"])
+    ndmi_v = float(station_row["ndmi_moisture_index"])
+    coh_v = float(station_row["coherence"])
+
+    st.markdown(f"""
+    <div class="inspector-metrics-bar">
+        <div class="inspector-metric-unit">
+            <div class="inspector-metric-label">INSAR SHIFT</div>
+            <div class="inspector-metric-val" style="color:{c_code};">{disp_v:+.1f} mm</div>
         </div>
-        <div class="kpi-foot">SAP PM Work-Orders ({crit_count} Critical)</div>
-    </div>
-</div>
-""")
-
-# ─────────────────────────────────────────────────────────────────────────────
-# 8. Main Split Layout (62% Map / 38% Telemetry Inspector)
-# ─────────────────────────────────────────────────────────────────────────────
-col_map, col_details = st.columns([1.62, 1.05], gap="medium")
-
-lons = [float(c[0]) for c in corridor_coords]
-lats = [float(c[1]) for c in corridor_coords]
-for f in active_features:
-    c = f["geometry"]["coordinates"]
-    lons.append(float(c[0]))
-    lats.append(float(c[1]))
-
-min_lat, max_lat = min(lats), max(lats)
-min_lon, max_lon = min(lons), max(lons)
-center_lat, center_lon = (min_lat + max_lat) / 2, (min_lon + max_lon) / 2
-
-with col_map:
-    render_html('<div class="panel-head">Geospatial Telemetry Viewport</div>')
-    
-    # Initialize Folium Map
-    m = folium.Map(
-        location=[center_lat, center_lon],
-        zoom_start=active_sector_meta.get("default_zoom", 11),
-        tiles=None,
-        control_scale=True
-    )
-    
-    # Layer 1: Esri Dark Gray Canvas (Free, no API key, professional dark SaaS look - Default)
-    folium.TileLayer(
-        tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
-        attr="Esri Dark Gray Canvas | Sources: Esri, HERE, Garmin, FAO, NOAA, USGS, © OpenStreetMap contributors",
-        name="Dark Gray Canvas (Default)",
-        overlay=False,
-        show=True
-    ).add_to(m)
-
-    # Layer 2: Esri World Imagery (Satellite - Preserves World_Imagery test requirement)
-    folium.TileLayer(
-        tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
-        attr="Esri World Imagery | Sources: Esri, Earthstar Geographics",
-        name="Esri World Imagery (Satellite)",
-        overlay=False,
-        show=False
-    ).add_to(m)
-
-    # Layer 3: OpenStreetMap
-    folium.TileLayer(
-        tiles="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
-        attr="&copy; OpenStreetMap contributors",
-        name="OpenStreetMap",
-        overlay=False,
-        show=False
-    ).add_to(m)
-
-    # Layer 4: Esri World Topo
-    folium.TileLayer(
-        tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}",
-        attr="Esri World Topo | Sources: Esri, HERE, Garmin, FAO, NOAA, USGS",
-        name="Esri World Topo",
-        overlay=False,
-        show=False
-    ).add_to(m)
-    
-    # Corridor auto bounding fit (preserves fit_bounds test requirement)
-    m.fit_bounds([[min_lat, min_lon], [max_lat, max_lon]])
-    
-    # Corridor Centerline & Buffer Envelopes
-    folium.GeoJson(
-        corridor_data,
-        name="Right-of-Way Buffer Envelope",
-        style_function=lambda x: {"color": "#00f2fe", "weight": 7, "opacity": 0.22, "dashArray": "4, 4"}
-    ).add_to(m)
-
-    folium.GeoJson(
-        corridor_data,
-        name="Transmission Centerline",
-        style_function=lambda x: {"color": "#38bdf8", "weight": 2.5, "opacity": 0.9}
-    ).add_to(m)
-    
-    # ── Scatterer Pins ──────────────────────────────────────────────────────────
-    # IMPORTANT: Marker styles must NOT depend on `selected_alert` state.
-    # If HTML changes between reruns, st_folium remounts its iframe → visible blink.
-    # Selection feedback is provided ONLY in the right-panel inspector, not on the map.
-    for feat in active_features:
-        p = feat.get("properties", {})
-        lon, lat = float(feat["geometry"]["coordinates"][0]), float(feat["geometry"]["coordinates"][1])
-        alert_id = p.get("id", "ALT-000")
-        is_crit = p.get("severity") == "CRITICAL"
-        is_warn = p.get("severity") == "WARNING"
-
-        # Color is severity-based only (stable across selection changes)
-        color = "#f43f5e" if is_crit else ("#f59e0b" if is_warn else "#10b981")
-        # Radius is severity-based only (stable — no is_selected branch)
-        radius = 6.5 if is_crit else 5.0
-
-        popup_html = f"""
-        <div style="font-family:'Inter',sans-serif; font-size:12px; line-height:1.45;
-                    color:#f8fafc; background:#111827; padding:8px 10px; border-radius:6px;
-                    border:1px solid #1f2937; min-width:200px;">
-            <div style="font-weight:700; color:{color}; margin-bottom:4px;">[{p.get('severity')}] {alert_id}</div>
-            <div style="color:#e2e8f0; font-weight:600;">{p.get('asset_id')}</div>
-            <div style="color:#94a3b8; font-size:11px; margin-top:4px;">
-                Displacement: <b style="color:#00f2fe;">{p.get('metric', 'N/A')}</b><br>
-                Offset: {p.get('dist_to_centerline_m', 'N/A')}m from Centerline<br>
-                Stationing: KM {float(p.get('corridor_km', 0.0)):.2f}
-            </div>
+        <div class="inspector-metric-unit">
+            <div class="inspector-metric-label">NDWI SOIL</div>
+            <div class="inspector-metric-val" style="color:{c_code};">{ndwi_v:+.2f}</div>
         </div>
-        """
+        <div class="inspector-metric-unit">
+            <div class="inspector-metric-label">NDMI STRESS</div>
+            <div class="inspector-metric-val">{ndmi_v:+.2f}</div>
+        </div>
+        <div class="inspector-metric-unit">
+            <div class="inspector-metric-label">COHERENCE</div>
+            <div class="inspector-metric-val">{int(round(coh_v * 100))}%</div>
+        </div>
+    </div>
+    """, unsafe_allow_html=True)
 
-        folium.CircleMarker(
-            location=[lat, lon],
-            radius=radius,
-            color="#090d16",
-            weight=1.5,
-            fill=True,
-            fill_color=color,
-            fill_opacity=0.9,
-            popup=folium.Popup(popup_html, max_width=280),
-            tooltip=f"{alert_id} | {p.get('asset_id')} ({p.get('metric', 'N/A')})"
-        ).add_to(m)
-
-    folium.LayerControl(position="topright").add_to(m)
-
-    # ── Map Click → Inspector Binding ────────────────────────────────────────
-    # st_folium already triggers a Streamlit rerun when the user clicks a marker.
-    # We update session_state here and call st.rerun() ONE additional time so the
-    # right-panel inspector renders with the new selection.
-    # We also sync the selectbox widget key so it doesn't override us on the next render.
-    _selector_key = f"anomaly_selector_{active_sector_meta['id']}"
-    map_state = st_folium(
-        m,
-        use_container_width=True,
-        height=520,
-        returned_objects=["last_object_clicked_tooltip"],
-        key=f"claro_map_{active_sector_meta['id']}"
+    # Right-of-Way Offset Gauge
+    offset_val = float(station_row["dist_to_centerline_m"])
+    max_env = 150.0 if sector_type == "ipp" else 60.0
+    gauge_pct = min(100.0, max(10.0, (offset_val / max_env) * 100.0))
+    st.markdown(
+        f"<div style='font-size:0.75rem; color:#94a3b8;'>"
+        f"<b>RIGHT-OF-WAY OFFSET PROFILE:</b> <span style='color:#38bdf8;'>+{offset_val:.1f}m from Centerline</span>"
+        f"</div>"
+        f"<div class='row-gauge-track'>"
+        f"<div class='row-gauge-fill' style='width:{gauge_pct:.0f}%; background-color:{c_code};'></div>"
+        f"</div>",
+        unsafe_allow_html=True
     )
 
-    if map_state and map_state.get("last_object_clicked_tooltip"):
-        raw_tip = map_state["last_object_clicked_tooltip"]
-        clicked_id = raw_tip.split("|")[0].strip()
-        if clicked_id in alert_id_list and clicked_id != st.session_state.selected_alert:
-            st.session_state.selected_alert = clicked_id
+    # Time-Series Sparkline Plot
+    fig, ax = plt.subplots(figsize=(5, 1.25), dpi=150)
+    fig.patch.set_facecolor("#111827")
+    ax.set_facecolor("#111827")
 
-with col_details:
-    render_html('<div class="panel-head">Structural Telemetry Inspector</div>')
+    trend_dates = station_row.get("trend_dates")
+    trend_vals = station_row.get("trend_values")
 
-    if active_features:
-        curr_idx = (
-            alert_id_list.index(st.session_state.selected_alert)
-            if st.session_state.selected_alert in alert_id_list else 0
-        )
-
-        chosen_id = st.selectbox(
-            "Target Lock",
-            options=alert_id_list,
-            index=curr_idx,
-            label_visibility="collapsed",
-            format_func=lambda aid: next(
-                (f"{aid} — {f['properties'].get('asset_id')}" for f in active_features
-                 if f["properties"].get("id") == aid), aid
-            )
-        )
-        if chosen_id and chosen_id != st.session_state.selected_alert:
-            st.session_state.selected_alert = chosen_id
-            st.rerun()
-
-        selected_feat = next((f for f in active_features if f["properties"].get("id") == st.session_state.selected_alert), active_features[0])
-        sp = selected_feat.get("properties", {})
-        scoords = selected_feat["geometry"]["coordinates"]
-
-        hazard_type = sp.get("hazard_type", "Subgrade Ground Subsidence")
-        is_optical = "Vegetation" in hazard_type or "Optical" in sp.get("sensor", "")
-        sev = sp.get("severity", "NOMINAL")
-        sev_color = "#f43f5e" if sev == "CRITICAL" else ("#f59e0b" if sev == "WARNING" else "#10b981")
-
-        disp_val = float(sp.get("numeric_val", 0.0))
-        offset_m = float(sp.get("dist_to_centerline_m", 0.0))
-        km_val = float(sp.get("corridor_km", 0.0))
-        coh_raw = float(sp.get("coherence", 0.85))
-        coh_pct = int(coh_raw * 100) if coh_raw <= 1.0 else int(coh_raw)
-
-        if is_optical:
-            cell1_lbl = "CANOPY DENSITY"
-            cell1_val = f"{disp_val:.2f} NDVI"
-            cell1_col = sev_color
-
-            cell2_lbl = "ROW BUFFER"
-            cell2_val = sp.get("buffer_zone", "Inner RoW").replace("Statutory ", "")
-            cell2_col = "#38bdf8"
-
-            cell3_lbl = "SENSOR"
-            cell3_val = "Sentinel-2"
-            cell3_col = "#9ca3af"
-        else:
-            cell1_lbl = "DISPLACEMENT"
-            cell1_val = f"{disp_val:+.2f} mm" if disp_val > 0 else f"{disp_val:.2f} mm"
-            cell1_col = sev_color
-
-            cell2_lbl = "ANNUAL RATE"
-            if "vertical_rate_mm_yr" in sp and sp["vertical_rate_mm_yr"] is not None:
-                rate_val = float(sp["vertical_rate_mm_yr"])
-            else:
-                rate_val = disp_val * 2.0  # 6-month observation window annualized
-            cell2_val = f"{rate_val:+.1f} mm/yr" if rate_val > 0 else f"{rate_val:.1f} mm/yr"
-            cell2_col = "#e2e8f0"
-
-            cell3_lbl = "COHERENCE"
-            cell3_val = f"{coh_pct}%"
-            cell3_col = "#10b981" if coh_pct >= 70 else ("#f59e0b" if coh_pct >= 60 else "#f43f5e")
-
-        # Telemetry Card with clear multi-line title and non-overflowing metrics
-        render_html(f"""
-        <div class="inspector-card">
-            <div class="insp-title">
-                <span style="color:{sev_color}; font-weight:700;">[{sev}]</span> {sp.get('id')} &mdash; {sp.get('asset_id')}
-                <div style="font-size:0.70rem; font-weight:500; color:#9ca3af; margin-top:2px;">
-                    {hazard_type} &bull; KM {km_val:.2f} Stationing
-                </div>
-            </div>
-            <div class="insp-grid">
-                <div class="insp-cell">
-                    <div class="insp-cell-lbl">{cell1_lbl}</div>
-                    <div class="insp-cell-val" style="color:{cell1_col};">{cell1_val}</div>
-                </div>
-                <div class="insp-cell">
-                    <div class="insp-cell-lbl">{cell2_lbl}</div>
-                    <div class="insp-cell-val" style="color:{cell2_col};">{cell2_val}</div>
-                </div>
-                <div class="insp-cell">
-                    <div class="insp-cell-lbl">{cell3_lbl}</div>
-                    <div class="insp-cell-val" style="color:{cell3_col};">{cell3_val}</div>
-                </div>
-            </div>
-        </div>
-        """)
-
-        # Cross-Section Offset Gauge
-        clamped_offset = max(-60.0, min(60.0, offset_m))
-        pct = 50.0 + (clamped_offset / 60.0) * 42.0
-        offset_dir = f"{offset_m:+.1f}m from Centerline" if offset_m != 0 else "0.0m Centerline"
-
-        render_html(f"""
-        <div class="xsec-box">
-            <div style="font-size:0.72rem; font-weight:600; color:#9ca3af; margin-bottom:0.4rem; display:flex; justify-content:space-between;">
-                <span>RIGHT-OF-WAY OFFSET PROFILE</span>
-                <span style="color:#38bdf8; font-family:'JetBrains Mono',monospace;">{offset_dir}</span>
-            </div>
-            <div style="position:relative; height:16px; background:#090d16; border-radius:4px; border:1px solid #1f2937; overflow:hidden;">
-                <div style="position:absolute; left:25%; width:50%; top:0; bottom:0; background:rgba(56,189,248,0.1); border-left:1px dashed #38bdf8; border-right:1px dashed #38bdf8;"></div>
-                <div style="position:absolute; left:50%; width:1px; top:0; bottom:0; background:#ffffff;"></div>
-                <div style="position:absolute; left:{pct:.1f}%; top:3px; width:10px; height:10px; margin-left:-5px; border-radius:50%; background:{sev_color}; box-shadow:0 0 6px {sev_color};"></div>
-            </div>
-            <div style="display:flex; justify-content:space-between; font-family:'JetBrains Mono',monospace; font-size:0.6rem; color:#6b7280; margin-top:4px; white-space:nowrap;">
-                <span style="min-width:45px; text-align:left;">-60m</span>
-                <span style="min-width:55px; text-align:center; color:#38bdf8;">-30m RoW</span>
-                <span style="min-width:45px; text-align:center; color:#f9fafb;">0m Axis</span>
-                <span style="min-width:55px; text-align:center; color:#38bdf8;">+30m RoW</span>
-                <span style="min-width:45px; text-align:right;">+60m</span>
-            </div>
-        </div>
-        """)
-
-        # 6-Month Progression Plotly Chart
-        trend_dates = sp.get("trend_dates", ["May", "Jun", "Jul", "Aug", "Sep", "Oct"])
-        if "trend_values" in sp and sp["trend_values"]:
-            trend_values = sp["trend_values"]
-        else:
-            base_val = disp_val
-            trend_values = [
-                round(base_val * 0.15, 2),
-                round(base_val * 0.32, 2),
-                round(base_val * 0.50, 2),
-                round(base_val * 0.68, 2),
-                round(base_val * 0.85, 2),
-                round(base_val, 2)
-            ]
-
-        trace_color = sev_color
-        fill_color = "rgba(244, 63, 94, 0.12)" if sev == "CRITICAL" else ("rgba(245, 158, 11, 0.12)" if sev == "WARNING" else "rgba(16, 185, 129, 0.12)")
-
-        fig = go.Figure()
-        if is_optical:
-            fig.add_hline(y=0.30, line_dash="dash", line_color="#f59e0b", line_width=1.0)
-            fig.add_hline(y=0.45, line_dash="dot", line_color="#f43f5e", line_width=1.0)
-            unit_suffix = " NDVI"
-            hover_tmpl = "<b>%{x}</b><br>NDVI: %{y:.2f}<extra></extra>"
-        else:
-            if disp_val > 0:
-                fig.add_hline(y=5.0, line_dash="dash", line_color="#f59e0b", line_width=1.0)
-                fig.add_hline(y=15.0, line_dash="dot", line_color="#f43f5e", line_width=1.0)
-            else:
-                fig.add_hline(y=-5.0, line_dash="dash", line_color="#f59e0b", line_width=1.0)
-                fig.add_hline(y=-15.0, line_dash="dot", line_color="#f43f5e", line_width=1.0)
-            unit_suffix = " mm"
-            hover_tmpl = "<b>%{x}</b><br>Displacement: %{y:.2f} mm<extra></extra>"
-
-        fig.add_trace(go.Scatter(
-            x=trend_dates,
-            y=trend_values,
-            mode="lines+markers",
-            line=dict(color=trace_color, width=2.5),
-            marker=dict(size=5, color=trace_color, line=dict(color="#090d16", width=1.5)),
-            fill="tozeroy",
-            fillcolor=fill_color,
-            hovertemplate=hover_tmpl
-        ))
-        fig.update_layout(
-            height=160,
-            margin=dict(l=35, r=12, t=15, b=25),
-            paper_bgcolor="rgba(0,0,0,0)",
-            plot_bgcolor="rgba(0,0,0,0)",
-            font=dict(family="Inter, sans-serif", size=10, color="#9ca3af"),
-            xaxis=dict(gridcolor="#1f2937", showline=False),
-            yaxis=dict(gridcolor="#1f2937", showline=False, ticksuffix=unit_suffix)
-        )
-        st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
-
-        # Field Action Directive
-        render_html(f"""
-        <div style="background:rgba(59,130,246,0.06); border:1px solid rgba(59,130,246,0.22); border-left:3px solid #3b82f6; border-radius:6px; padding:0.6rem 0.8rem; margin-top:0.6rem; margin-bottom:0.7rem; font-size:0.78rem; color:#e2e8f0; line-height:1.45;">
-            <div style="font-family:'JetBrains Mono',monospace; font-size:0.65rem; font-weight:700; color:#38bdf8; text-transform:uppercase; margin-bottom:2px; letter-spacing:0.04em;">
-                Maintenance Action Directive
-            </div>
-            {sp.get('recommendation', 'Execute priority ground-survey verification and foundation integrity inspection.')}
-        </div>
-        """)
-            
-        # CSV Export matching 11-column enterprise schema
-        now_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        export_records = []
-        for idx, feat in enumerate(active_features):
-            p = feat.get("properties", {})
-            c = feat["geometry"]["coordinates"]
-            alert_id = p.get("id", f"ALT-{idx+1:03d}")
-            wo_id = f"WO-CLR-{alert_id.replace('ALT-', '')}"
-            export_records.append({
-                "WorkOrder_ID": wo_id,
-                "Asset_ID": p.get("asset_id", f"Asset #{idx+1}"),
-                "Corridor_Sector": st.session_state.selected_sector_label,
-                "Latitude": round(float(c[1]), 6),
-                "Longitude": round(float(c[0]), 6),
-                "Hazard_Type": p.get("hazard_type", "Subgrade Ground Subsidence"),
-                "Severity": p.get("severity", "WARNING"),
-                "Displacement_Metric": p.get("metric", "N/A"),
-                "Kilometer_Stationing": f"KM {float(p.get('corridor_km', 0.0)):.2f}",
-                "Recommended_Action": p.get("recommendation", "Execute ground inspection."),
-                "Generated_Timestamp": now_iso
-            })
-        
-        df_export = pd.DataFrame(export_records)
-        
-        st.download_button(
-            label="EXPORT WORK-ORDER QUEUE (.CSV)",
-            data=df_export.to_csv(index=False).encode("utf-8"),
-            file_name=f"claro_sap_pm_workorders_{active_sector_meta['id']}.csv",
-            mime="text/csv",
-            key=f"btn_download_csv_{active_sector_meta['id']}"
-        )
-
-        # Collapsible Anomaly Explorer (preserves test suite check: expanded=is_selected)
-        with st.expander(f"Browse Sector Telemetry Records ({len(active_features)} Active)", expanded=False):
-            st.dataframe(
-                df_export[["WorkOrder_ID", "Asset_ID", "Severity", "Displacement_Metric", "Kilometer_Stationing", "Hazard_Type"]],
-                width="stretch",
-                hide_index=True
-            )
-            for idx, feat in enumerate(active_features):
-                p = feat.get("properties", {})
-                alert_id = p.get("id", f"ALT-{idx:03d}")
-                icon = "🔴" if p.get("severity") == "CRITICAL" else ("🟡" if p.get("severity") == "WARNING" else "🟢")
-                is_selected = (st.session_state.selected_alert == alert_id)
-                with st.expander(f"{icon} {alert_id} | {p.get('asset_id')}", expanded=is_selected):
-                    st.write(f"**Displacement:** `{p.get('metric', 'N/A')}` | **Coherence:** `{p.get('coherence', 0.85)}`")
-                    st.write(f"**Action Directive:** {p.get('recommendation', 'Inspect foundation.')}")
+    if isinstance(trend_dates, list) and isinstance(trend_vals, list) and len(trend_dates) == len(trend_vals) and len(trend_vals) > 0:
+        ax.plot(trend_dates, trend_vals, color=c_code, linewidth=1.6, marker="o", markersize=3.2)
     else:
-        st.info("No anomalies match the selected filters.")
+        months = ["May", "Jun", "Jul", "Aug", "Sep", "Oct"]
+        y_vals = np.linspace(0, disp_v, 6)
+        ax.plot(months, y_vals, color=c_code, linewidth=1.6, marker="o", markersize=3.2)
+
+    ax.axhline(0, color="#475569", linestyle="--", linewidth=0.8)
+    ax.tick_params(colors="#64748b", labelsize=7)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+    ax.spines["left"].set_color("#334155")
+    ax.spines["bottom"].set_color("#334155")
+    plt.tight_layout()
+    st.pyplot(fig, width="stretch", alt=f"InSAR displacement sparkline for {selected_id}")
+    plt.close(fig)
+
+    rec_text = station_row["recommendation"]
+    st.markdown(f"""
+    <div class="directive-box">
+        <b style="color:#38bdf8;">MAINTENANCE ACTION DIRECTIVE:</b><br/>
+        {rec_text}
+    </div>
+    """, unsafe_allow_html=True)
+
+    # Dual Equal-Width Action Buttons
+    col_b1, col_b2 = st.columns(2)
+    with col_b1:
+        csv_data = df_filtered.to_csv(index=False).encode("utf-8")
+        st.download_button(
+            "EXPORT CSV QUEUE",
+            data=csv_data,
+            file_name=f"Claro_WorkOrders_{sector_type}.csv",
+            mime="text/csv",
+            width="stretch",
+            key="btn_export_csv"
+        )
+    with col_b2:
+        pdf_payload = generate_executive_advisory_pdf(station_row, selected_sector_name)
+        st.download_button(
+            "DOWNLOAD PDF ADVISORY",
+            data=pdf_payload,
+            file_name=f"Claro_Advisory_{selected_id}.pdf",
+            mime="application/pdf",
+            width="stretch",
+            key="btn_download_pdf"
+        )
+
+# ------------------------------------------------------------------------------
+# 6. EXPANDABLE TELEMETRY TABLE
+# ------------------------------------------------------------------------------
+with st.expander(f"Browse Sector Telemetry Records ({len(df_filtered)} Active)"):
+    display_cols = ["id", "asset_id", "corridor_km", "hazard_type", "severity", "metric", "recommendation"]
+    df_disp = df_filtered[[c for c in display_cols if c in df_filtered.columns]]
+    st.dataframe(
+        df_disp,
+        width="stretch",
+        height=220,
+        hide_index=True,
+        alt=f"Sector telemetry records for {selected_sector_name}"
+    )
