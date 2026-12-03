@@ -1,0 +1,8 @@
+schema_version: 1
+module_path: sample_data
+title: InSAR & Optical Sample Geospatial Datasets
+scope:
+    - data/
+source_files: []
+depends_on: []
+related_to: []

@@ -1,0 +1,4 @@
+- Alert features are exchanged as GeoJSON FeatureCollections with a fixed property schema (`id`, `asset_id`, `severity`, `color_hex`, `color_rgb`, `numeric_val`, `ndwi_soil_saturation`, `ndmi_moisture_index`, `dist_to_centerline_m`, `coherence`, `sensor`, `recommendation`).
+- Severity values are normalized to the uppercase set {CRITICAL, WARNING, NOMINAL} and mapped to a consistent color palette (#ef4444 / #f59e0b / #10b981) across both the inspector cards and the pydeck ScatterplotLayer.
+- Data loading uses `@st.cache_data` keyed on file mtime so cached GeoJSON refreshes when underlying `data/*.geojson` files change.
+- Sector selection is driven by a single `SECTOR_CATALOG` dict mapping display names to relative `corridor` and `alerts` paths, keeping asset routing declarative.

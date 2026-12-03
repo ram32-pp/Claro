@@ -1,0 +1,1 @@
+The Jhimpir pipeline is run by executing `python module1_ipp_processor.py` from within `data/radar/jhimpir_iip_asset/`; it expects at least one `*.geojson`, one `*_los_disp.tif` (or `*_unw_phase.tif`), and one `*_corr.tif` in that same directory, and writes `alerts_jhimpir.geojson` plus `IPP_Diagnostic_Plot.png` back into the working directory.

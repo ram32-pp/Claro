@@ -1,0 +1,4 @@
+- Alert features follow a fixed property schema (`id`, `hazard_type`, `severity`, `metric`, `numeric_val`, `coherence`, `dist_to_centerline_m`, `asset_id`, `sensor`, `recommendation`) across all `alerts*.geojson` files.
+- Severity classification uses three thresholds on LOS displacement: CRITICAL at ≤ -15 mm, WARNING at ≤ -5 mm, NOMINAL otherwise.
+- Site-scoped raster inputs are named with a stable prefix pattern (`S1AD_*_corr.tif`, `S1DD_*_los_disp.tif`, `*_water_mask.tif`) so the processor can discover them via glob without hard-coded filenames.
+- Vector assets are stored as WGS84 GeoJSON and reprojected to EPSG:32642 (UTM Zone 42N) before buffering and stationing calculations.

@@ -1,0 +1,1 @@
+GeoTIFF rasters from ASF HyP3 / Sentinel-1 processing; GeoJSON + KML vectors consumed by geopandas, rasterio, shapely, numpy, matplotlib in the processor script.

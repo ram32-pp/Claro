@@ -1,6 +1,7 @@
 # Claro: Orbital Grid Telemetry & Structural Resilience Platform
 # Production Python Dependencies (Target: Python 3.11 / 3.12 / 3.14 LTS)
 streamlit>=1.35.0
+matplotlib>=3.8.0
 folium>=0.16.0
 streamlit-folium>=0.20.0
 plotly>=5.20.0

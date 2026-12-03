@@ -1,0 +1,5 @@
+- Each script exposes a top-level `run_*` or `extract_*` function and guards execution behind `if __name__ == "__main__":` with default path arguments pointing at `data/`.
+- Alert outputs are serialized as GeoJSON FeatureCollections with a `properties` block containing standardized fields such as `hazard_type`, `severity` (CRITICAL/WARNING), `metric`, `numeric_val`, `coherence`, `buffer_zone`, `sensor`, `date_detected`, and `recommendation`.
+- Geospatial inputs are read from JSON/GeoJSON files and buffered against the corridor centerline (30m for optical RoW, 60m for radar foundation zone) before raster clipping via `rasterio.mask`.
+- Coordinate handling rounds longitude/latitude to 6 decimal places and reprojects between WGS84 and a metric CRS (EPSG:32642 or EPSG:3857) before distance calculations.
+- Earth Engine usage is wrapped in try/except blocks that fall back to interactive `ee.Authenticate()`, Colab native auth, or a deterministic local simulator when credentials or the runtime are unavailable.

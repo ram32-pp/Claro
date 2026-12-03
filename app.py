@@ -1,6 +1,6 @@
 # ==============================================================================
 # CLARO v5.0 // SPACEBORNE INFRASTRUCTURE DIAGNOSTIC PLATFORM
-# Enterprise Demo Engine: Zero-Truncation Flexbox UI, Carto Dark GL Tiles,
+# Enterprise Demo Engine: Zero-Truncation Flexbox UI, Esri/Carto Raster Tiles,
 # Dual-Sensor InSAR + GEE Fusion, and Valid PDF Executive Advisory Export
 # ==============================================================================
 
@@ -9,7 +9,8 @@ import os
 import json
 import numpy as np
 import pandas as pd
-import pydeck as pdk
+import folium
+from streamlit_folium import st_folium
 import matplotlib.pyplot as plt
 import streamlit as st
 
@@ -269,6 +270,15 @@ selected_sector_name = st.sidebar.selectbox(
 )
 active_sector_info = SECTOR_CATALOG[selected_sector_name]
 sector_type = active_sector_info["type"]
+
+st.sidebar.markdown("**BASEMAP STYLE**")
+basemap_provider = st.sidebar.radio(
+    "Basemap provider",
+    options=["Esri Dark Gray Canvas", "Esri World Satellite", "OpenStreetMap Standard"],
+    index=0,
+    key="basemap_provider_radio",
+    label_visibility="collapsed"
+)
 
 st.sidebar.markdown("**LAYER FILTERS**")
 insar_layer = st.sidebar.checkbox("Sentinel-1 InSAR (Geotech)", value=True, key="chk_insar")
@@ -569,78 +579,98 @@ if sector_station_key not in st.session_state:
 with col_map:
     st.markdown("##### Geospatial Telemetry Viewport")
 
-    layers = []
-    corridor_paths = extract_corridor_paths(corridor_data)
-    if corridor_paths:
-        layers.append(pdk.Layer(
-            "PathLayer",
-            id="corridor_path",
-            data=corridor_paths,
-            get_path="path",
-            get_color=[0, 229, 255, 200],
-            width_scale=20,
-            width_min_pixels=3,
-            get_width=4,
-            pickable=False
-        ))
+    # --- Basemap raster tile engine (Leaflet XYZ; no WebGL, no Mapbox token) ---
+    # Explicit public, key-free tile endpoints guarantee a visible basemap with no
+    # watermark (Carto's raster tiles now require an API key and stamp one) and
+    # avoid the pitch-black canvas produced by GL-style URLs. Esri uses {z}/{y}/{x};
+    # OpenStreetMap uses {z}/{x}/{y} with {s} subdomains (Leaflet default a/b/c).
+    BASEMAP_TILES = {
+        "Esri Dark Gray Canvas": (
+            "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+            "Esri, HERE, Garmin, OpenStreetMap contributors",
+        ),
+        "Esri World Satellite": (
+            "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+            "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+        ),
+        "OpenStreetMap Standard": (
+            "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+            "&copy; OpenStreetMap contributors",
+        ),
+    }
+    tile_url, tile_attr = BASEMAP_TILES.get(
+        basemap_provider, BASEMAP_TILES["Esri Dark Gray Canvas"]
+    )
 
+    m = folium.Map(
+        location=[center_lat, center_lon],
+        zoom_start=int(round(zoom_level)),
+        tiles=tile_url,
+        attr=tile_attr,
+        zoom_control=True,
+        control_scale=True,
+        prefer_canvas=True,
+    )
+
+    # Cyan corridor asset vectors (LineString / MultiLineString -> [lat, lon])
+    for path in extract_corridor_paths(corridor_data):
+        latlon = [[c[1], c[0]] for c in path["path"]]
+        if latlon:
+            folium.PolyLine(
+                latlon,
+                color="#00e5ff",
+                weight=4,
+                opacity=0.85,
+                tooltip=selected_sector_name,
+            ).add_to(m)
+
+    # Telemetry scatterers as GeoJSON CircleMarkers so feature properties (id)
+    # survive click events for Inspector sync.
     if not df_filtered.empty:
-        layers.append(pdk.Layer(
-            "ScatterplotLayer",
-            id="telemetry_scatter",
-            data=df_filtered,
-            get_position=["lon", "lat"],
-            get_color="color_rgb",
-            get_radius=45,
-            radius_min_pixels=6,
-            radius_max_pixels=13,
-            pickable=True,
-            auto_highlight=True
-        ))
-
-    # Explicit Carto Dark Matter GL tile style URL ensures visible roads & terrain
-    CARTO_DARK_STYLE = "https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json"
-
-    view_state = pdk.ViewState(
-        longitude=center_lon,
-        latitude=center_lat,
-        zoom=zoom_level,
-        pitch=30
-    )
-
-    deck = pdk.Deck(
-        layers=layers,
-        initial_view_state=view_state,
-        map_style=CARTO_DARK_STYLE,
-        tooltip={
-            "html": (
-                "<div style='font-family:Inter,sans-serif; font-size:12px;'>"
-                "<b style='color:#38bdf8;'>{id}</b><br/>"
-                "<b>Asset:</b> {asset_id}<br/>"
-                "<b>Severity:</b> {severity}<br/>"
-                "<b>Station:</b> Km {corridor_km}<br/>"
-                "<b>Metric:</b> {metric}"
-                "</div>"
+        point_features = []
+        for _, r in df_filtered.iterrows():
+            point_features.append({
+                "type": "Feature",
+                "geometry": {
+                    "type": "Point",
+                    "coordinates": [float(r["lon"]), float(r["lat"])],
+                },
+                "properties": {
+                    "id": str(r["id"]),
+                    "asset_id": str(r["asset_id"]),
+                    "severity": str(r["severity"]),
+                    "station": f"Km {float(r['corridor_km']):.2f}",
+                    "metric": str(r["metric"]),
+                    "color_hex": str(r["color_hex"]),
+                },
+            })
+        folium.GeoJson(
+            {"type": "FeatureCollection", "features": point_features},
+            name="Telemetry Scatterers",
+            marker=folium.CircleMarker(radius=6, weight=2, fill=True, fill_opacity=0.9),
+            style_function=lambda feat: {
+                "color": feat["properties"]["color_hex"],
+                "fillColor": feat["properties"]["color_hex"],
+            },
+            tooltip=folium.GeoJsonTooltip(
+                fields=["id", "asset_id", "severity", "station", "metric"],
+                aliases=["ID", "Asset", "Severity", "Station", "Metric"],
             ),
-            "style": {"backgroundColor": "#0f172a", "color": "#f8fafc", "border": "1px solid #1e293b"}
-        }
-    )
+        ).add_to(m)
 
-    map_state = st.pydeck_chart(
-        deck,
-        width="stretch",
+    map_out = st_folium(
+        m,
         height=520,
-        selection_mode="single-object",
-        on_select="rerun",
-        key=f"pydeck_{selected_sector_name}",
-        alt=f"Geospatial telemetry map for {selected_sector_name}"
+        use_container_width=True,
+        returned_objects=["last_clicked"],
+        key=f"folium_{selected_sector_name}",
     )
 
     # Sync map click selection directly to Inspector
     try:
-        selected_objs = map_state.selection.get("objects", {}).get("telemetry_scatter", [])
-        if selected_objs:
-            clicked_id = selected_objs[0].get("id")
+        last_clicked = map_out.get("last_clicked") if isinstance(map_out, dict) else None
+        if isinstance(last_clicked, dict):
+            clicked_id = (last_clicked.get("properties") or {}).get("id")
             if clicked_id and clicked_id in set(df_alerts["id"]):
                 st.session_state[sector_station_key] = clicked_id
     except Exception:

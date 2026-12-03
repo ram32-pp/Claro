@@ -1,0 +1,1 @@
+Google Earth Engine API (`earthengine-api`) for server-side Sentinel-2 L2A Harmonized compositing; rasterio + geopandas + shapely for local GeoTIFF masking and vector buffering; numpy for APS planar ramp fitting and index math; matplotlib for executive 300 DPI charts; pyproj Transformer for WGS84 ↔ EPSG:32642/Upsg:3857 stationing.

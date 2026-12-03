@@ -1,0 +1,1 @@
+Streamlit-based demo engine that visualizes Sentinel-1 InSAR and Sentinel-2 optical corridor telemetry, orchestrating processing scripts and sample datasets into an interactive geospatial inspector with PDF advisory export.

@@ -1,0 +1,1 @@
+Standalone Python scripts that ingest transmission corridor vectors and Sentinel-2/Sentinel-1 satellite data to detect vegetation intrusion, ground subsidence, and soil saturation hazards along power-line corridors.

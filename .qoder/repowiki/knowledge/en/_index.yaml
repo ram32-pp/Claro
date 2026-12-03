@@ -1,0 +1,44 @@
+# 知识卡导出索引文件
+schema_version: 1
+locale: en-US
+branch: main
+nodes_managed: true
+exported_at: "2026-12-03T07:19:23Z"
+modules:
+    "":
+        dir_name: Claro v5.0 — Spaceborne Infrastructure Diagnostic Platform
+        title: Claro v5.0 — Spaceborne Infrastructure Diagnostic Platform
+        scope:
+            - .gitignore
+            - requirements.txt
+            - runtime.txt
+            - app.py
+            - test_app.py
+            - standardize_alerts.py
+            - pipeline_runner.ipynb
+            - verify_10_of_10.py
+            - Jhimpir_S2_Multispectral_Audit.png
+        source_files: []
+        children:
+            - processing_scripts
+            - sample_data
+        depends_on: []
+        related_to: []
+    processing_scripts:
+        dir_name: Claro Orbital Corridor Processing Scripts
+        title: Claro Orbital Corridor Processing Scripts
+        scope:
+            - scripts/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    sample_data:
+        dir_name: InSAR & Optical Sample Geospatial Datasets
+        title: InSAR & Optical Sample Geospatial Datasets
+        scope:
+            - data/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []

@@ -1,0 +1,1 @@
+Python 3.11–3.14 with Streamlit >=1.35, PyDeck >=0.9, GeoPandas >=0.14, Rasterio >=1.3, Plotly/Folium for layered mapping, Matplotlib for sparklines and PDF advisory generation.

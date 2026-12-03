@@ -1,0 +1,1 @@
+`python app.py` launches the Streamlit dashboard; `python standardize_alerts.py` regenerates the standardized Jhimpir alert GeoJSON under `data/` before the app can render it. `runtime.txt` declares the target runtime version for deployment.
